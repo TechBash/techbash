@@ -62,6 +62,7 @@ async function processCss(sourceFile, outFile) {
     minify: true,
     sourcemap: false,
     target: 'es2020',
+    external: ['/images/*', '/icons/*', '/fonts/*'],
     loader: {
       '.css': 'css'
     }

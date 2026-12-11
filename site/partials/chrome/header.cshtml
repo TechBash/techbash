@@ -1,0 +1,33 @@
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var nav = Model.Data.GetData("navigation.json");
+    var primaryItems = nav.GetProperty("primary");
+    var cta = nav.GetProperty("primaryCta");
+}
+<a class="skip-link" href="#content">Skip to main content</a>
+@Raw(await Model.IncludeAsync("partials/chrome/color-band.cshtml"))
+<header class="site-header" id="top">
+    <div class="wrap nav">
+        <a class="brand" href="/" aria-label="TechBash home">
+            <img src="/images/techbash.png" alt="TechBash" class="brand-logo" />
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+            <span class="nav-toggle-label">Menu</span>
+        </button>
+
+        <nav id="navLinks" class="nav-links" aria-label="Primary">
+            @foreach (var item in primaryItems.EnumerateArray())
+            {
+                var href = item.GetProperty("href").GetString() ?? "/";
+                var label = item.GetProperty("label").GetString() ?? "";
+                var isCurrent = string.Equals(Model.CurrentUrl, href, StringComparison.OrdinalIgnoreCase);
+                <a href="@href" @(isCurrent ? "aria-current=\"page\"" : "")>@label</a>
+            }
+            <a class="btn btn-primary nav-cta" href="@cta.GetProperty("href").GetString()">@cta.GetProperty("label").GetString()</a>
+        </nav>
+    </div>
+</header>

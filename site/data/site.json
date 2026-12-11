@@ -1,0 +1,56 @@
+{
+  "siteName": "TechBash",
+  "companyName": "TechBash Foundation",
+  "baseUrl": "https://techbash.com",
+  "defaultTitle": "TechBash 2026 - Build. Learn. Connect.",
+  "defaultDescription": "Join TechBash, a community-run developer conference at Kalahari Resorts in Pocono Manor, Pennsylvania, for practical learning, modern software topics, and connection.",
+  "currentEventYear": 2026,
+  "nextEventYear": 2027,
+  "eventDates": "October 13-16, 2026",
+  "eventCountdownIso": "2026-10-13T08:00:00-04:00",
+  "venue": {
+    "name": "Kalahari Resorts & Conventions",
+    "location": "Pocono Manor, Pennsylvania",
+    "address": "250 Kalahari Blvd, Pocono Manor, PA 18349",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=250+Kalahari+Blvd%2C+Pocono+Manor%2C+PA+18349",
+    "bookingUrl": "https://book.passkey.com/e/51199907",
+    "phone": "1-877-525-2427",
+    "phoneHref": "tel:+18775252427"
+  },
+  "foundation": {
+    "name": "TechBash Foundation",
+    "url": "https://techbashfoundation.org",
+    "address": "PO Box 641, Avondale, PA 19311",
+    "summary": "In 2015, six developers set out with a vision to bring a regional software and web developer conference to the Northeast US. The foundation was formed to support the vision of the group."
+  },
+  "sessionize": {
+    "eventId": "h5eiwhmk",
+    "speakerWallScript": "https://sessionize.com/api/v2/h5eiwhmk/view/SpeakerWall",
+    "scheduleScript": "https://sessionize.com/api/v2/h5eiwhmk/view/GridSmart",
+    "sessionsUrl": "https://sessionize.com/techbash-2026/"
+  },
+  "zohoCampaigns": {
+    "actionUrl": "https://vlqh-zgph.maillist-manage.net/weboptin.zc",
+    "zx": "12fa2ce22",
+    "zcvers": "3.0",
+    "zcld": "1e7349b984e440f1",
+    "zcUrl": "vlqh-zgph.maillist-manage.net",
+    "zcFormIx": "3z9aa6dfed7e445ba985d58500f2599c6f8ef2f5dc7527b1c421e0a93255eb9cdc"
+  },
+  "zohoForms": {
+    "contactFormUrl": "https://forms.zohopublic.com/techbash/form/ContactUs/formperma/techbash-contact",
+    "fallbackEmail": "info@techbash.com"
+  },
+  "apps": {
+    "appleUrl": "https://apps.apple.com/tj/app/techbash/id6443588937",
+    "googleUrl": "https://play.google.com/store/apps/details?id=com.pennstreetdesign.techbash&hl=en"
+  },
+  "social": [
+    { "id": "facebook", "label": "TechBash on Facebook", "url": "https://www.facebook.com/techbash/" },
+    { "id": "x", "label": "TechBash on X", "url": "https://twitter.com/techbash" },
+    { "id": "instagram", "label": "TechBash on Instagram", "url": "https://instagram.com/techbash" },
+    { "id": "github", "label": "TechBash on GitHub", "url": "https://github.com/techbash" },
+    { "id": "slack", "label": "TechBash on Slack", "url": "https://techbashconf.slack.com/" },
+    { "id": "youtube", "label": "TechBash on YouTube", "url": "https://www.youtube.com/c/techbashdevconference" }
+  ]
+}

@@ -1,0 +1,51 @@
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var site = Model.Data.GetData("site.json");
+    var nav = Model.Data.GetData("navigation.json");
+    var foundation = site.GetProperty("foundation");
+    var apps = site.GetProperty("apps");
+    var footerLinks = nav.GetProperty("footer");
+    var currentYear = site.GetProperty("currentEventYear").GetInt32();
+}
+@Raw(await Model.IncludeAsync("partials/chrome/color-band.cshtml"))
+<footer class="site-footer">
+    <div class="wrap footer-grid">
+        <div class="footer-col footer-foundation">
+            <h2>techbash foundation</h2>
+            <p>
+                @foundation.GetProperty("summary").GetString()
+                You can find out more about the founders by visiting
+                <a href="@foundation.GetProperty("url").GetString()" target="_blank" rel="noopener noreferrer">techbashfoundation.org</a>.
+            </p>
+            <div class="footer-apps">
+                <h3>Get the TechBash app</h3>
+                <div class="footer-app-badges">
+                    <a class="btn btn-outline-light btn-sm" href="@apps.GetProperty("appleUrl").GetString()" target="_blank" rel="noopener noreferrer">App Store (iOS)</a>
+                    <a class="btn btn-outline-light btn-sm" href="@apps.GetProperty("googleUrl").GetString()" target="_blank" rel="noopener noreferrer">Google Play</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-col footer-links-col">
+            <h3>Useful Links</h3>
+            <nav class="footer-links" aria-label="Footer useful links">
+                @foreach (var item in footerLinks.EnumerateArray())
+                {
+                    <a href="@item.GetProperty("href").GetString()">@item.GetProperty("label").GetString()</a>
+                }
+            </nav>
+        </div>
+
+        <div class="footer-col footer-meta-col">
+            <p class="footer-meta">
+                &copy; <span data-current-year>@currentYear</span> @foundation.GetProperty("name").GetString().<br />
+                @foundation.GetProperty("address").GetString()
+            </p>
+            <p class="footer-meta">
+                All Rights Reserved.<br />
+                <a href="/privacy/">Privacy Policy</a><br />
+                <a href="/code-of-conduct/">Code of Conduct</a>
+            </p>
+        </div>
+    </div>
+</footer>

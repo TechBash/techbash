@@ -1,0 +1,110 @@
+.wrap {
+  width: 100%;
+  max-width: var(--tb-max-width);
+  margin-inline: auto;
+  padding-inline: var(--tb-gutter);
+}
+
+.color-band {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  height: 6px;
+  width: 100%;
+}
+
+.color-band span:nth-child(1) { background-color: var(--tb-band-1); }
+.color-band span:nth-child(2) { background-color: var(--tb-band-2); }
+.color-band span:nth-child(3) { background-color: var(--tb-band-3); }
+.color-band span:nth-child(4) { background-color: var(--tb-band-4); }
+.color-band span:nth-child(5) { background-color: var(--tb-band-5); }
+.color-band span:nth-child(6) { background-color: var(--tb-band-6); }
+.color-band span:nth-child(7) { background-color: var(--tb-band-7); }
+
+/* Section theme bands matching techbash-modern */
+.theme {
+  padding-block: var(--tb-section-pad);
+}
+
+.theme.whitetheme {
+  background-color: var(--tb-white);
+  color: var(--tb-slate-600);
+}
+
+.theme.lighttheme {
+  background-color: var(--tb-blue-025);
+  color: var(--tb-slate-600);
+}
+
+.theme.darktheme {
+  background-color: var(--tb-navy-900);
+  color: var(--tb-blue-050);
+}
+
+.theme.darktheme h1,
+.theme.darktheme h2,
+.theme.darktheme h3,
+.theme.darktheme h4 {
+  color: var(--tb-white);
+}
+
+.theme.darktheme a {
+  color: var(--tb-blue-400);
+}
+
+.theme.bluetheme {
+  background-color: var(--tb-blue-400);
+  color: var(--tb-navy-900);
+}
+
+.theme.bluetheme h1,
+.theme.bluetheme h2,
+.theme.bluetheme h3 {
+  color: var(--tb-navy-900);
+}
+
+.theme.purpletheme {
+  background-color: var(--tb-purple-600);
+  color: var(--tb-white);
+}
+
+.theme.purpletheme h1,
+.theme.purpletheme h2,
+.theme.purpletheme h3,
+.theme.purpletheme .eyebrow {
+  color: var(--tb-white);
+}
+
+.theme.purpletheme a {
+  color: var(--tb-blue-050);
+}
+
+.theme.socialmediatheme {
+  background-color: var(--tb-slate-800);
+  padding-block: 1.25rem;
+}
+
+.page-content {
+  max-width: 900px;
+}
+
+.page-content ul,
+.page-content ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.page-content li {
+  margin-bottom: 0.4rem;
+}
+
+.content-notice {
+  background-color: var(--tb-blue-025);
+  border-left: 4px solid var(--tb-blue-500);
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--tb-radius-sm);
+  margin-block: 1.5rem;
+}
+
+.content-notice p:last-child {
+  margin-bottom: 0;
+}

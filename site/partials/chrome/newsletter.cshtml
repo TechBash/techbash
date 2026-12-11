@@ -1,0 +1,53 @@
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var site = Model.Data.GetData("site.json");
+    var zoho = site.GetProperty("zohoCampaigns");
+    var currentYear = site.GetProperty("currentEventYear").GetInt32();
+    var nextYear = site.GetProperty("nextEventYear").GetInt32();
+}
+<section class="theme bluetheme newsletter-band" id="NewsletterSignup" aria-labelledby="newsletter-heading">
+    <div class="wrap newsletter-inner">
+        <div class="newsletter-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </div>
+        <h2 id="newsletter-heading">SIGN UP FOR OUR NEWSLETTER</h2>
+        <p>
+            Are you interested in keeping informed with TechBash @currentYear? Would you like to stay in the loop for future events, such as TechBash @nextYear?
+            If so, please join our newsletter. You should expect up to 2 emails per month, increasing to once a week leading up to the event.
+        </p>
+
+        <form method="post"
+              action="@zoho.GetProperty("actionUrl").GetString()"
+              target="_blank"
+              id="zcampaignOptinForm"
+              class="newsletter-form">
+            <label class="sr-only" for="Newsletter-Email">Email address</label>
+            <input type="email"
+                   name="CONTACT_EMAIL"
+                   id="Newsletter-Email"
+                   class="newsletter-input"
+                   placeholder="name@example.com"
+                   required />
+            <button type="submit" name="SIGNUP_SUBMIT_BUTTON" id="zcWebOptin" class="btn btn-dark">Subscribe Now</button>
+
+            <input type="hidden" id="fieldBorder" value="" />
+            <input type="hidden" id="submitType" name="submitType" value="optinCustomView" />
+            <input type="hidden" id="emailReportId" name="emailReportId" value="" />
+            <input type="hidden" id="formType" name="formType" value="QuickForm" />
+            <input type="hidden" name="zx" id="cmpZuid" value="@zoho.GetProperty("zx").GetString()" />
+            <input type="hidden" name="zcvers" value="@zoho.GetProperty("zcvers").GetString()" />
+            <input type="hidden" name="oldListIds" id="allCheckedListIds" value="" />
+            <input type="hidden" id="mode" name="mode" value="OptinCreateView" />
+            <input type="hidden" id="zcld" name="zcld" value="@zoho.GetProperty("zcld").GetString()" />
+            <input type="hidden" id="zctd" name="zctd" value="" />
+            <input type="hidden" id="document_domain" value="" />
+            <input type="hidden" id="zc_Url" value="@zoho.GetProperty("zcUrl").GetString()" />
+            <input type="hidden" id="new_optin_response_in" value="0" />
+            <input type="hidden" id="duplicate_optin_response_in" value="0" />
+            <input type="hidden" name="zc_trackCode" id="zc_trackCode" value="ZCFORMVIEW" />
+            <input type="hidden" id="zc_formIx" name="zc_formIx" value="@zoho.GetProperty("zcFormIx").GetString()" />
+            <input type="hidden" id="viewFrom" value="URL_ACTION" />
+            <input type="hidden" id="scriptless" name="scriptless" value="yes" />
+        </form>
+    </div>
+</section>

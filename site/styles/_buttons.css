@@ -1,0 +1,79 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-family: var(--tb-font-nav);
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  padding: 0.7rem 1.35rem;
+  border-radius: var(--tb-radius-sm);
+  border: 2px solid transparent;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn-sm {
+  font-size: 0.875rem;
+  padding: 0.5rem 0.95rem;
+}
+
+.btn-primary {
+  background-color: var(--tb-blue-500);
+  color: var(--tb-white);
+  border-color: var(--tb-blue-500);
+}
+
+.btn-primary:hover {
+  background-color: var(--tb-blue-600);
+  border-color: var(--tb-blue-600);
+  color: var(--tb-white);
+}
+
+.btn-dark {
+  background-color: var(--tb-navy-900);
+  color: var(--tb-white);
+  border-color: var(--tb-navy-900);
+}
+
+.btn-dark:hover {
+  background-color: var(--tb-slate-800);
+  border-color: var(--tb-slate-800);
+  color: var(--tb-white);
+}
+
+.btn-outline-light {
+  background-color: transparent;
+  color: var(--tb-white);
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.btn-outline-light:hover {
+  background-color: var(--tb-white);
+  color: var(--tb-navy-900);
+  border-color: var(--tb-white);
+}
+
+.btn-outline-dark {
+  background-color: transparent;
+  color: var(--tb-navy-900);
+  border-color: var(--tb-navy-900);
+}
+
+.btn-outline-dark:hover {
+  background-color: var(--tb-navy-900);
+  color: var(--tb-white);
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}

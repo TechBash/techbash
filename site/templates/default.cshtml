@@ -1,0 +1,33 @@
+@model TechBash.StaticGen.RazorTemplateModel
+@{
+    var site = Model.Data.GetData("site.json");
+    var company = site.GetProperty("companyName").GetString() ?? "TechBash";
+    var pageTitle = Model.Get("title", site.GetProperty("defaultTitle").GetString() ?? "TechBash");
+    var fullTitle = pageTitle.Contains("TechBash", StringComparison.OrdinalIgnoreCase) ? pageTitle : $"{pageTitle} - {company}";
+}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@fullTitle</title>
+    @Raw(await Model.IncludeAsync("partials/head/meta.cshtml"))
+    @Raw(await Model.IncludeAsync("partials/head/icons.cshtml"))
+    <link rel="stylesheet" href="/assets/site.css" />
+</head>
+<body class="page-default">
+    @Raw(await Model.IncludeAsync("partials/chrome/header.cshtml"))
+
+    <main id="content" class="theme whitetheme">
+        <div class="wrap page-content">
+            @Raw(Model.Content)
+        </div>
+    </main>
+
+    @Raw(await Model.IncludeAsync("partials/chrome/newsletter.cshtml"))
+    @Raw(await Model.IncludeAsync("partials/chrome/social-strip.cshtml"))
+    @Raw(await Model.IncludeAsync("partials/chrome/footer.cshtml"))
+
+    <script src="/assets/scripts/site.js" defer></script>
+</body>
+</html>

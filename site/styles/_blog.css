@@ -1,0 +1,43 @@
+.blog-list {
+  display: grid;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+
+.blog-list-item {
+  border-bottom: 1px solid var(--tb-border);
+  padding-bottom: 1.5rem;
+}
+
+.blog-list-item h2 {
+  font-size: clamp(1.3rem, 2.5vw, 1.65rem);
+  margin-bottom: 0.35rem;
+}
+
+.blog-list-item h2 a {
+  text-decoration: none;
+  color: var(--tb-navy-900);
+}
+
+.blog-list-item h2 a:hover {
+  color: var(--tb-blue-500);
+}
+
+.blog-meta {
+  font-size: 0.9rem;
+  color: var(--tb-slate-600);
+  margin-bottom: 0.5rem;
+}
+
+.blog-article-header {
+  border-bottom: 2px solid var(--tb-blue-100);
+  padding-bottom: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.blog-body img {
+  border-radius: var(--tb-radius-md);
+  margin-block: 1.25rem;
+}

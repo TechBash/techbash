@@ -1,0 +1,113 @@
+.archive-year-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .archive-year-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .archive-year-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.archive-year-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--tb-blue-025);
+  border: 1px solid var(--tb-border);
+  border-radius: var(--tb-radius-md);
+  padding: 1.25rem;
+  text-decoration: none;
+  color: var(--tb-slate-600);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.archive-year-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--tb-shadow-md);
+}
+
+.archive-year-card h2 {
+  color: var(--tb-navy-900);
+  margin-bottom: 0.35rem;
+}
+
+.archive-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.archive-nav a {
+  display: inline-block;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--tb-radius-sm);
+  background: var(--tb-blue-025);
+  border: 1px solid var(--tb-border);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.archive-nav a[aria-current="page"] {
+  background: var(--tb-navy-900);
+  color: var(--tb-white);
+  border-color: var(--tb-navy-900);
+}
+
+.archive-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-block: 1.25rem;
+}
+
+.archive-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.archive-table th,
+.archive-table td {
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--tb-border);
+}
+
+.archive-table th {
+  background: var(--tb-blue-025);
+  color: var(--tb-navy-900);
+  font-family: var(--tb-font-nav);
+}
+
+.archive-media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-block: 1.25rem;
+}
+
+.archive-person-card {
+  background: var(--tb-white);
+  border: 1px solid var(--tb-border);
+  border-radius: var(--tb-radius-md);
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.archive-person-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--tb-radius-sm);
+  margin-bottom: 0.5rem;
+}

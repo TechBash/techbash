@@ -1,0 +1,24 @@
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var site = Model.Data.GetData("site.json");
+    var baseUrl = site.GetProperty("baseUrl").GetString() ?? "https://techbash.com";
+    var siteName = site.GetProperty("siteName").GetString() ?? "TechBash";
+    var defaultDesc = site.GetProperty("defaultDescription").GetString() ?? "";
+    var title = Model.Get("title", site.GetProperty("defaultTitle").GetString() ?? "TechBash");
+    var description = Model.Get("metaDescription", Model.Get("summary", defaultDesc));
+    var canonicalUrl = baseUrl.TrimEnd('/') + (Model.CurrentUrl.StartsWith("/") ? Model.CurrentUrl : "/" + Model.CurrentUrl);
+    var ogImage = Model.Get("ogImage", baseUrl.TrimEnd('/') + "/images/techbash.png");
+}
+<meta name="description" content="@description" />
+<link rel="canonical" href="@canonicalUrl" />
+<meta property="og:type" content="@Model.Get("ogType", "website")" />
+<meta property="og:site_name" content="@siteName" />
+<meta property="og:title" content="@title" />
+<meta property="og:description" content="@description" />
+<meta property="og:url" content="@canonicalUrl" />
+<meta property="og:image" content="@ogImage" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="@title" />
+<meta name="twitter:description" content="@description" />
+<meta name="twitter:image" content="@ogImage" />
+<link rel="alternate" type="application/rss+xml" title="@siteName Blog RSS" href="/feed.xml" />

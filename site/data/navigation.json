@@ -1,0 +1,28 @@
+{
+  "primary": [
+    { "label": "About", "href": "/aboutus/" },
+    { "label": "Speakers", "href": "/#speaker-wall" },
+    { "label": "Schedule", "href": "/schedule/" },
+    { "label": "Workshops", "href": "/#workshops" },
+    { "label": "Sponsors", "href": "/#sponsors" },
+    { "label": "Archive", "href": "/archive/" },
+    { "label": "Blog", "href": "/blog/" },
+    { "label": "Contact", "href": "/contact/" }
+  ],
+  "primaryCta": {
+    "label": "Updates",
+    "href": "/#NewsletterSignup"
+  },
+  "footer": [
+    { "label": "About TechBash", "href": "/aboutus/" },
+    { "label": "Why Attend", "href": "/#why" },
+    { "label": "Speakers", "href": "/#speaker-wall" },
+    { "label": "Conference Schedule", "href": "/schedule/" },
+    { "label": "Workshops", "href": "/#workshops" },
+    { "label": "Sponsors", "href": "/#sponsors" },
+    { "label": "Archive", "href": "/archive/" },
+    { "label": "Blog", "href": "/blog/" },
+    { "label": "Contact", "href": "/contact/" },
+    { "label": "Latest News Feed (RSS)", "href": "/feed.xml" }
+  ]
+}

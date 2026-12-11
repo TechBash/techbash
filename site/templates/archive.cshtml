@@ -1,0 +1,32 @@
+@model TechBash.StaticGen.RazorTemplateModel
+@{
+    var site = Model.Data.GetData("site.json");
+    var company = site.GetProperty("companyName").GetString() ?? "TechBash";
+    var title = Model.Get("title", "TechBash Archive");
+}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@title - @company</title>
+    @Raw(await Model.IncludeAsync("partials/head/meta.cshtml"))
+    @Raw(await Model.IncludeAsync("partials/head/icons.cshtml"))
+    <link rel="stylesheet" href="/assets/site.css" />
+</head>
+<body class="page-archive">
+    @Raw(await Model.IncludeAsync("partials/chrome/header.cshtml"))
+
+    <main id="content" class="theme whitetheme">
+        <div class="wrap page-content archive-page">
+            @Raw(Model.Content)
+        </div>
+    </main>
+
+    @Raw(await Model.IncludeAsync("partials/chrome/newsletter.cshtml"))
+    @Raw(await Model.IncludeAsync("partials/chrome/social-strip.cshtml"))
+    @Raw(await Model.IncludeAsync("partials/chrome/footer.cshtml"))
+
+    <script src="/assets/scripts/site.js" defer></script>
+</body>
+</html>

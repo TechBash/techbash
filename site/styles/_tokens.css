@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&family=Montserrat:wght@500;700&family=Oswald:wght@500;600;700&family=Source+Sans+Pro:wght@400;600;700&display=swap");
+
+:root {
+  /* Core TechBash brand palette (parity with techbash-modern) */
+  --tb-navy-900: #121921;
+  --tb-slate-800: #243242;
+  --tb-slate-700: #364b63;
+  --tb-slate-600: #486484;
+  --tb-blue-600: #186293;
+  --tb-blue-500: #238ed5;
+  --tb-blue-400: #5fb0e5;
+  --tb-blue-300: #a1d0f0;
+  --tb-blue-100: #cde6f7;
+  --tb-blue-050: #e3f1fa;
+  --tb-blue-025: #ecf5fe;
+
+  /* 7-segment brand color band */
+  --tb-band-1: #20c997;
+  --tb-band-2: #6f42c1;
+  --tb-band-3: #007bff;
+  --tb-band-4: #dc3545;
+  --tb-band-5: #ffc107;
+  --tb-band-6: #28a745;
+  --tb-band-7: #fd7e14;
+
+  --tb-purple-600: #6f42c1;
+  --tb-purple-800: #4e2d89;
+  --tb-white: #ffffff;
+  --tb-border: #d7e3ee;
+
+  /* Typography */
+  --tb-font-body: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --tb-font-heading: "Oswald", Helvetica, Arial, sans-serif;
+  --tb-font-nav: "Cabin", Arial, sans-serif;
+  --tb-font-accent: "Montserrat", Arial, sans-serif;
+
+  /* Sizing & rhythm */
+  --tb-max-width: 1140px;
+  --tb-gutter: clamp(1rem, 3vw, 2rem);
+  --tb-section-pad: clamp(2.5rem, 5vw, 4.5rem);
+  --tb-radius-sm: 4px;
+  --tb-radius-md: 8px;
+  --tb-radius-lg: 12px;
+  --tb-shadow-sm: 0 2px 8px rgba(18, 25, 33, 0.08);
+  --tb-shadow-md: 0 8px 24px rgba(18, 25, 33, 0.14);
+}

@@ -1,0 +1,51 @@
+@model TechBash.StaticGen.RazorTemplateModel
+@{
+    var site = Model.Data.GetData("site.json");
+    var company = site.GetProperty("companyName").GetString() ?? "TechBash";
+    var title = Model.Get("title", "TechBash Blog");
+    var date = Model.Get("date", "");
+    var author = Model.Get("author", "TechBash");
+}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@title - @company</title>
+    @Raw(await Model.IncludeAsync("partials/head/meta.cshtml"))
+    @Raw(await Model.IncludeAsync("partials/head/icons.cshtml"))
+    <link rel="stylesheet" href="/assets/site.css" />
+</head>
+<body class="page-blog-post">
+    @Raw(await Model.IncludeAsync("partials/chrome/header.cshtml"))
+
+    <main id="content" class="theme whitetheme">
+        <article class="wrap page-content blog-article">
+            <header class="blog-article-header">
+                <p class="eyebrow"><a href="/blog/">&larr; All Blog Posts</a></p>
+                <h1>@title</h1>
+                <p class="blog-meta">
+                    @if (!string.IsNullOrWhiteSpace(date))
+                    {
+                        <time datetime="@date">@date</time>
+                    }
+                    @if (!string.IsNullOrWhiteSpace(author))
+                    {
+                        <span> &middot; By @author</span>
+                    }
+                </p>
+            </header>
+
+            <div class="blog-body">
+                @Raw(Model.Content)
+            </div>
+        </article>
+    </main>
+
+    @Raw(await Model.IncludeAsync("partials/chrome/newsletter.cshtml"))
+    @Raw(await Model.IncludeAsync("partials/chrome/social-strip.cshtml"))
+    @Raw(await Model.IncludeAsync("partials/chrome/footer.cshtml"))
+
+    <script src="/assets/scripts/site.js" defer></script>
+</body>
+</html>
