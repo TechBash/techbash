@@ -1,0 +1,41 @@
+{
+  "prospectusUrl": "/contact/",
+  "tiers": [
+    {
+      "id": "headline",
+      "name": "Headline Sponsors",
+      "sponsors": []
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum Sponsors",
+      "sponsors": []
+    },
+    {
+      "id": "gold",
+      "name": "Gold Sponsors",
+      "sponsors": []
+    },
+    {
+      "id": "silver",
+      "name": "Silver Sponsors",
+      "sponsors": []
+    },
+    {
+      "id": "bronze",
+      "name": "Bronze Sponsors",
+      "sponsors": []
+    },
+    {
+      "id": "media",
+      "name": "Media & Community Sponsors",
+      "sponsors": [
+        {
+          "name": "TechBash Foundation",
+          "url": "https://techbashfoundation.org",
+          "logo": "/images/techbash.png"
+        }
+      ]
+    }
+  ]
+}

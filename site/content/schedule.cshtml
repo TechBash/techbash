@@ -1,0 +1,27 @@
+---
+template: default.cshtml
+title: Conference Schedule
+metaDescription: Explore the TechBash conference schedule, keynotes, breakout sessions, and hands-on workshops powered by Sessionize.
+---
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var site = Model.Data.GetData("site.json");
+    var year = site.GetProperty("currentEventYear").GetInt32();
+    var sessionize = site.GetProperty("sessionize");
+    var scheduleScript = sessionize.GetProperty("scheduleScript").GetString() ?? "";
+    var sessionsUrl = sessionize.GetProperty("sessionsUrl").GetString() ?? "https://sessionize.com/";
+}
+<h1>TechBash @year Conference Schedule</h1>
+
+<div class="content-notice" role="note">
+    <p><strong>Live agenda powered by Sessionize.</strong></p>
+    <p>Session times and room assignments may change. Tuesday full-day workshops require a 4-day ticket and workshop selection during registration.</p>
+    <p><a class="btn btn-primary btn-sm" href="@sessionsUrl" target="_blank" rel="noopener noreferrer">Open Schedule on Sessionize</a></p>
+</div>
+
+<section aria-label="Sessionize conference schedule">
+    <script src="@scheduleScript"></script>
+    <noscript>
+        <p>Enable JavaScript to view the interactive schedule, or <a href="@sessionsUrl" target="_blank" rel="noopener noreferrer">browse the full schedule on Sessionize</a>.</p>
+    </noscript>
+</section>

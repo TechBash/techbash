@@ -1,0 +1,38 @@
+---
+template: default.cshtml
+title: Contact Us
+metaDescription: Contact the TechBash organizers with questions about registration, speaking, sponsorship, or community partnerships.
+---
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var site = Model.Data.GetData("site.json");
+    var zohoForms = site.GetProperty("zohoForms");
+    var formUrl = zohoForms.GetProperty("contactFormUrl").GetString() ?? "";
+    var fallbackEmail = zohoForms.GetProperty("fallbackEmail").GetString() ?? "info@techbash.com";
+    var foundation = site.GetProperty("foundation");
+}
+<h1>Contact TechBash</h1>
+<p>Have a question about attending, speaking, sponsoring, or volunteering at TechBash? Send us a message using the form below.</p>
+
+<section aria-label="TechBash contact form">
+    <iframe
+        class="zoho-form-frame"
+        title="TechBash Contact Form"
+        src="@formUrl"
+        loading="lazy"
+        frameborder="0"
+        allowfullscreen>
+    </iframe>
+    <noscript>
+        <p>JavaScript or iframe support is required to load the embedded Zoho Form. You can <a href="@formUrl" target="_blank" rel="noopener noreferrer">open the contact form directly</a>.</p>
+    </noscript>
+</section>
+
+<div class="content-notice" role="note">
+    <p><strong>Other ways to reach us</strong></p>
+    <p>
+        Email: <a href="mailto:@fallbackEmail">@fallbackEmail</a><br />
+        Mailing address: @foundation.GetProperty("name").GetString(), @foundation.GetProperty("address").GetString()<br />
+        Community Slack: <a href="https://techbashconf.slack.com/" target="_blank" rel="noopener noreferrer">techbashconf.slack.com</a>
+    </p>
+</div>

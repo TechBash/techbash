@@ -1,0 +1,50 @@
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var site = Model.Data.GetData("site.json");
+    var year = site.GetProperty("currentEventYear").GetInt32();
+    var dates = site.GetProperty("eventDates").GetString() ?? "";
+    var countdownIso = site.GetProperty("eventCountdownIso").GetString() ?? "";
+    var venue = site.GetProperty("venue");
+}
+<section class="hero">
+    <div class="wrap hero-inner">
+        <p class="eyebrow">Northeast US Developer Conference</p>
+        <h1>TechBash @year</h1>
+        <p class="hero-lead">
+            Four days of practical software development, hands-on workshops, inspiring keynotes, and community connection.
+        </p>
+        <div class="hero-meta">
+            <span>@dates</span>
+            <span>@venue.GetProperty("name").GetString() &mdash; @venue.GetProperty("location").GetString()</span>
+        </div>
+        <div class="btn-row">
+            <a class="btn btn-primary" href="/schedule/">Explore Schedule</a>
+            <a class="btn btn-outline-light" href="/aboutus/">About TechBash</a>
+            <a class="btn btn-outline-light" href="/contact/">Contact Organizers</a>
+        </div>
+    </div>
+</section>
+
+<section class="countdown-band" aria-label="Event countdown">
+    <div class="wrap" data-countdown="@countdownIso">
+        <p class="eyebrow" style="color: #cde6f7;">Countdown to TechBash @year</p>
+        <div class="countdown-grid">
+            <div class="countdown-cell">
+                <span class="countdown-value" data-countdown-days>--</span>
+                <span class="countdown-label">Days</span>
+            </div>
+            <div class="countdown-cell">
+                <span class="countdown-value" data-countdown-hours>--</span>
+                <span class="countdown-label">Hours</span>
+            </div>
+            <div class="countdown-cell">
+                <span class="countdown-value" data-countdown-minutes>--</span>
+                <span class="countdown-label">Minutes</span>
+            </div>
+            <div class="countdown-cell">
+                <span class="countdown-value" data-countdown-seconds>--</span>
+                <span class="countdown-label">Seconds</span>
+            </div>
+        </div>
+    </div>
+</section>

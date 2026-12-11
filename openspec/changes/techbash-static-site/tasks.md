@@ -23,9 +23,9 @@
 
 ## 4. Conference Pages & Integrations
 
-- [ ] 4.1 Create `site/data/sponsors.json` (grouped by Headline, Platinum, Gold, Silver, Bronze, Media tiers) and `site/partials/home/sponsors.cshtml` to render sponsors statically at build time; verify populated tiers render in priority order and empty tiers are omitted.
-- [ ] 4.2 Author the home page (`site/content/index.cshtml` or `index.html`) and modular home section partials (`hero`, `keynotes`, `why-attend`, `speaker-wall` with Sessionize embed, `schedule`, `workshops`, `sponsors`, `event-links`); verify `/` renders all sections with visual parity to `techbash-modern`.
-- [ ] 4.3 Author core informational and legal pages (`site/content/aboutus.md`, `schedule.md` with Sessionize embed, `privacy.md`, `code-of-conduct.md`, `contact.md` with Zoho Form integration and fallback contact details, and `404.md`); verify each route builds to its clean URL (`/aboutus/`, `/schedule/`, `/privacy/`, `/code-of-conduct/`, `/contact/`, `/404.html`) and renders cleanly on mobile and desktop.
+- [x] 4.1 Create `site/data/sponsors.json` (grouped by Headline, Platinum, Gold, Silver, Bronze, Media tiers) and `site/partials/home/sponsors.cshtml` to render sponsors statically at build time; verify populated tiers render in priority order and empty tiers are omitted.
+- [x] 4.2 Author the home page (`site/content/index.cshtml` or `index.html`) and modular home section partials (`hero`, `keynotes`, `why-attend`, `speaker-wall` with Sessionize embed, `schedule`, `workshops`, `sponsors`, `event-links`); verify `/` renders all sections with visual parity to `techbash-modern`.
+- [x] 4.3 Author core informational and legal pages (`site/content/aboutus.md`, `schedule.md` with Sessionize embed, `privacy.md`, `code-of-conduct.md`, `contact.md` with Zoho Form integration and fallback contact details, and `404.md`); verify each route builds to its clean URL (`/aboutus/`, `/schedule/`, `/privacy/`, `/code-of-conduct/`, `/contact/`, `/404.html`) and renders cleanly on mobile and desktop.
 
 ## 5. Blog Archive & Historical Event Archive
 

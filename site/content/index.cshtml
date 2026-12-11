@@ -1,0 +1,13 @@
+---
+template: home.cshtml
+title: TechBash 2026 - Build. Learn. Connect.
+metaDescription: Join TechBash, a community-run developer conference at Kalahari Resorts in Pocono Manor, Pennsylvania, for practical learning, modern software topics, and connection.
+---
+@model TechBash.StaticGen.RazorPageModel
+@Raw(await Model.IncludeAsync("partials/home/hero.cshtml"))
+@Raw(await Model.IncludeAsync("partials/home/why-attend.cshtml"))
+@Raw(await Model.IncludeAsync("partials/home/keynotes.cshtml"))
+@Raw(await Model.IncludeAsync("partials/home/speaker-wall.cshtml"))
+@Raw(await Model.IncludeAsync("partials/home/schedule-workshops.cshtml"))
+@Raw(await Model.IncludeAsync("partials/home/sponsors.cshtml"))
+@Raw(await Model.IncludeAsync("partials/home/event-links.cshtml"))

@@ -1,0 +1,58 @@
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var data = Model.Data.GetData("sponsors.json");
+    var tiers = data.GetProperty("tiers");
+    var prospectusUrl = data.TryGetProperty("prospectusUrl", out var pUrl) ? pUrl.GetString() : "/contact/";
+    var hasAnySponsor = false;
+}
+<section class="theme whitetheme" id="sponsors">
+    <div class="wrap">
+        <header class="section-head">
+            <p class="eyebrow">Community partners</p>
+            <h2>Sponsors</h2>
+            <p>TechBash is made possible by organizations that invest in the developer community.</p>
+        </header>
+
+        @foreach (var tier in tiers.EnumerateArray())
+        {
+            var sponsors = tier.GetProperty("sponsors");
+            if (sponsors.GetArrayLength() == 0)
+            {
+                continue;
+            }
+
+            hasAnySponsor = true;
+            var tierName = tier.GetProperty("name").GetString() ?? "";
+            <div class="sponsor-tier">
+                <h3 class="sponsor-tier-title">@tierName</h3>
+                <div class="sponsor-grid">
+                    @foreach (var sponsor in sponsors.EnumerateArray())
+                    {
+                        var name = sponsor.GetProperty("name").GetString() ?? "";
+                        var url = sponsor.TryGetProperty("url", out var u) ? u.GetString() : "#";
+                        var logo = sponsor.TryGetProperty("logo", out var l) ? l.GetString() : "";
+                        <a class="sponsor-card" href="@url" target="_blank" rel="noopener noreferrer" aria-label="@name">
+                            @if (!string.IsNullOrWhiteSpace(logo))
+                            {
+                                <img src="@logo" alt="@name" loading="lazy" />
+                            }
+                            else
+                            {
+                                <span>@name</span>
+                            }
+                        </a>
+                    }
+                </div>
+            </div>
+        }
+
+        @if (!hasAnySponsor)
+        {
+            <p>Sponsorship opportunities are open for the upcoming TechBash conference.</p>
+        }
+
+        <div class="btn-row">
+            <a class="btn btn-primary" href="@prospectusUrl">Become a Sponsor</a>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,29 @@
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var site = Model.Data.GetData("site.json");
+    var year = site.GetProperty("currentEventYear").GetInt32();
+    var sessionize = site.GetProperty("sessionize");
+    var speakerWallScript = sessionize.GetProperty("speakerWallScript").GetString() ?? "";
+    var sessionsUrl = sessionize.GetProperty("sessionsUrl").GetString() ?? "/schedule/";
+}
+<section class="theme darktheme" id="speaker-wall">
+    <div class="wrap">
+        <header class="section-head">
+            <p class="eyebrow">The people behind the ideas</p>
+            <h2>Meet the @year Speakers</h2>
+            <p>Browse our speaker lineup powered directly by Sessionize.</p>
+        </header>
+
+        <div class="speaker-wall-controls" aria-label="Speaker wall scroll controls">
+            <button class="speaker-wall-control" id="speakers-left-button" type="button" aria-label="Scroll speakers left">&larr;</button>
+            <button class="speaker-wall-control" id="speakers-right-button" type="button" aria-label="Scroll speakers right">&rarr;</button>
+        </div>
+
+        <div class="speaker-wall" id="speakers-wall">
+            <script src="@speakerWallScript"></script>
+            <noscript>
+                <p>Enable JavaScript to view the interactive speaker wall, or <a href="@sessionsUrl" target="_blank" rel="noopener noreferrer">view speakers and sessions on Sessionize</a>.</p>
+            </noscript>
+        </div>
+    </div>
+</section>

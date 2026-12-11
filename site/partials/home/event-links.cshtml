@@ -1,0 +1,20 @@
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var site = Model.Data.GetData("site.json");
+    var venue = site.GetProperty("venue");
+}
+<section class="theme darktheme" id="venue">
+    <div class="wrap">
+        <header class="section-head">
+            <p class="eyebrow">Venue &amp; Travel</p>
+            <h2>@venue.GetProperty("name").GetString()</h2>
+            <p>@venue.GetProperty("address").GetString() &mdash; @venue.GetProperty("location").GetString()</p>
+        </header>
+
+        <div class="btn-row">
+            <a class="btn btn-primary" href="@venue.GetProperty("bookingUrl").GetString()" target="_blank" rel="noopener noreferrer">Check Resort Room Availability</a>
+            <a class="btn btn-outline-light" href="@venue.GetProperty("mapsUrl").GetString()" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            <a class="btn btn-outline-light" href="@venue.GetProperty("phoneHref").GetString()">Call @venue.GetProperty("phone").GetString()</a>
+        </div>
+    </div>
+</section>
