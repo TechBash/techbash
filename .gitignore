@@ -1,0 +1,18 @@
+# Build output
+dist/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# OS / IDE
+.DS_Store
+Thumbs.db

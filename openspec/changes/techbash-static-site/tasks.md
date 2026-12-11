@@ -2,17 +2,17 @@
 
 ## 1. Repository Scaffolding & Toolchain Setup
 
-- [ ] 1.1 Create the repository folder layout (`src/TechBash.StaticGen/`, `tests/TechBash.StaticGen.Tests/`, `tools/`, `site/content/`, `site/data/`, `site/templates/`, `site/partials/`, `site/styles/`, `site/scripts/`, `site/static/`), `.gitignore` (ignoring `dist/`, `node_modules/`, `bin/`, `obj/`), and solution file; verify `dotnet --version` (.NET 9) and `node --version` (Node 24) match project configuration.
-- [ ] 1.2 Create `package.json` with `esbuild` and `tools/asset-pipeline.mjs` to bundle and minify `site/styles/` (skipping `_*.css` partials) and `site/scripts/` (TypeScript to IIFE JS) into `dist/assets/`; verify `npm install` and `npm run assets` complete with exit code 0 and emit no files into `site/`.
-- [ ] 1.3 Create `build.ps1` supporting `-Mode Build | Run | All` and `-Port` that orchestrates `TechBash.StaticGen` followed by `npm run assets`; verify `./build.ps1 -Mode Build` runs end-to-end cleanly.
+- [x] 1.1 Create the repository folder layout (`src/TechBash.StaticGen/`, `tests/TechBash.StaticGen.Tests/`, `tools/`, `site/content/`, `site/data/`, `site/templates/`, `site/partials/`, `site/styles/`, `site/scripts/`, `site/static/`), `.gitignore` (ignoring `dist/`, `node_modules/`, `bin/`, `obj/`), and solution file; verify `dotnet --version` (.NET 9) and `node --version` (Node 24) match project configuration.
+- [x] 1.2 Create `package.json` with `esbuild` and `tools/asset-pipeline.mjs` to bundle and minify `site/styles/` (skipping `_*.css` partials) and `site/scripts/` (TypeScript to IIFE JS) into `dist/assets/`; verify `npm install` and `npm run assets` complete with exit code 0 and emit no files into `site/`.
+- [x] 1.3 Create `build.ps1` supporting `-Mode Build | Run | All` and `-Port` that orchestrates `TechBash.StaticGen` followed by `npm run assets`; verify `./build.ps1 -Mode Build` runs end-to-end cleanly.
 
 ## 2. Static Site Compiler (`TechBash.StaticGen`)
 
-- [ ] 2.1 Implement the `.NET 9` compiler core (`Markdig`, `RazorLight`, `YamlDotNet`) supporting `.md`/`.markdown`, `.cshtml`/`.razor`, and `.html`/`.htm` compilation, YAML front matter parsing, clean URL routing (`<slug>/index.html` and `index.html`), reserved folder exclusion, and static file passthrough from `site/static/` to `dist/`; verify with unit tests in `tests/TechBash.StaticGen.Tests/`.
-- [ ] 2.2 Implement build-time include resolution (`{{> path}}` and Razor `IncludeAsync`) with metadata inheritance, circular-include detection, and path-traversal rejection; verify with unit tests covering nested includes, circular failure, and out-of-root path rejection.
-- [ ] 2.3 Implement structured JSON/YAML data loading from `site/data/` exposed to Razor templates and partials, plus automated blog collection scanning (`site/content/blog/YYYY/MM/DD/*.md`) sorted reverse-chronologically; verify with unit tests reading sample JSON/YAML data and blog collections.
-- [ ] 2.4 Implement build-time RSS 2.0 (`dist/feed.xml`) and XML sitemap (`dist/sitemap.xml`, excluding `404.html`) generation; verify generated XML validates as well-formed RSS 2.0 and Sitemap 0.9 via automated tests.
-- [ ] 2.5 Implement the local preview server (`serve --port`) with clean URL directory resolution, standard MIME types, and HTTP 404 responses, and document local build/serve usage in `README.md`; verify `dotnet test` passes and local server returns 200 for clean URLs and 404 for unknown paths.
+- [x] 2.1 Implement the `.NET 9` compiler core (`Markdig`, `RazorLight`, `YamlDotNet`) supporting `.md`/`.markdown`, `.cshtml`/`.razor`, and `.html`/`.htm` compilation, YAML front matter parsing, clean URL routing (`<slug>/index.html` and `index.html`), reserved folder exclusion, and static file passthrough from `site/static/` to `dist/`; verify with unit tests in `tests/TechBash.StaticGen.Tests/`.
+- [x] 2.2 Implement build-time include resolution (`{{> path}}` and Razor `IncludeAsync`) with metadata inheritance, circular-include detection, and path-traversal rejection; verify with unit tests covering nested includes, circular failure, and out-of-root path rejection.
+- [x] 2.3 Implement structured JSON/YAML data loading from `site/data/` exposed to Razor templates and partials, plus automated blog collection scanning (`site/content/blog/YYYY/MM/DD/*.md`) sorted reverse-chronologically; verify with unit tests reading sample JSON/YAML data and blog collections.
+- [x] 2.4 Implement build-time RSS 2.0 (`dist/feed.xml`) and XML sitemap (`dist/sitemap.xml`, excluding `404.html`) generation; verify generated XML validates as well-formed RSS 2.0 and Sitemap 0.9 via automated tests.
+- [x] 2.5 Implement the local preview server (`serve --port`) with clean URL directory resolution, standard MIME types, and HTTP 404 responses, and document local build/serve usage in `README.md`; verify `dotnet test` passes and local server returns 200 for clean URLs and 404 for unknown paths.
 
 ## 3. Shared Layout Chrome & Responsive Theme
 
