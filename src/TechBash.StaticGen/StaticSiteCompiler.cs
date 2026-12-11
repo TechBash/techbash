@@ -41,6 +41,7 @@ public sealed class StaticSiteCompiler
         _razor = new RazorLightEngineBuilder()
             .UseFileSystemProject(_siteRoot)
             .UseMemoryCachingProvider()
+            .AddDefaultNamespaces("System", "System.Collections.Generic", "System.Linq", "System.Text.Json")
             .Build();
 
         _markdown = new MarkdownPipelineBuilder()
@@ -501,7 +502,7 @@ public sealed class StaticSiteCompiler
         {
             var key = Path.GetRelativePath(_siteRoot, sourceFile).Replace('\\', '/');
             var model = new RazorPageModel(this, sourceFile, metadata, includeStack, _dataLoader, _blogPosts, currentUrl);
-            var rendered = await _razor.CompileRenderAsync(key, model);
+            var rendered = await _razor.CompileRenderStringAsync(key, body, model);
             return await ReplaceTokensAsync(sourceFile, rendered, metadata, includeStack, currentUrl);
         }
 

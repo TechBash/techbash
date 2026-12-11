@@ -1,0 +1,67 @@
+{
+  "routes": [
+    {
+      "route": "/api/rss",
+      "rewrite": "/feed.xml"
+    },
+    {
+      "route": "/api/sitemap",
+      "redirect": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "route": "/sitemap",
+      "redirect": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "route": "/home",
+      "redirect": "/",
+      "statusCode": 301
+    },
+    {
+      "route": "/home/index",
+      "redirect": "/",
+      "statusCode": 301
+    },
+    {
+      "route": "/privacy/index",
+      "redirect": "/privacy/",
+      "statusCode": 301
+    },
+    {
+      "route": "/contact/index",
+      "redirect": "/contact/",
+      "statusCode": 301
+    },
+    {
+      "route": "/2019-schedule",
+      "redirect": "/2019/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/2019/07/29/techbash-2019---early-bird-tickets-are-now-available",
+      "redirect": "/blog/2019/07/29/techbash-2019-early-bird-tickets-are-now-available/",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/2019/08/21/check-out-the-list-of-sessions-for-techbash-2019-",
+      "redirect": "/blog/2019/08/21/check-out-the-list-of-sessions-for-techbash-2019/",
+      "statusCode": 301
+    }
+  ],
+  "responseOverrides": {
+    "404": {
+      "rewrite": "/404.html",
+      "statusCode": 404
+    }
+  },
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin"
+  },
+  "mimeTypes": {
+    ".xml": "application/xml; charset=utf-8",
+    ".json": "application/json; charset=utf-8"
+  }
+}

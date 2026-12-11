@@ -114,6 +114,7 @@ public sealed class StaticSiteCompilerTests : IDisposable
 
         var html = await File.ReadAllTextAsync(Path.Combine(_outputRoot, "page", "index.html"));
         Assert.Contains("Partial Override | From Caller", html);
+        Assert.DoesNotContain("label: Partial Override", html);
     }
 
     [Fact]
