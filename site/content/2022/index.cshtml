@@ -1,0 +1,8 @@
+---
+template: archive.cshtml
+title: TechBash 2022 Archive
+metaDescription: Historical archive for TechBash 2022 including event summary, schedules, and session materials.
+year: "2022"
+---
+@model TechBash.StaticGen.RazorPageModel
+@Raw(await Model.IncludeAsync("partials/archive/year-page.cshtml"))

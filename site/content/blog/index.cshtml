@@ -1,0 +1,28 @@
+---
+template: default.cshtml
+title: TechBash Blog
+metaDescription: News, announcements, speaker highlights, and event updates from TechBash (2019-2026).
+---
+@model TechBash.StaticGen.RazorPageModel
+<h1>TechBash Blog</h1>
+<p>News, announcements, speaker highlights, and updates from the TechBash developer conference. Subscribe via <a href="/feed.xml">RSS</a>.</p>
+
+<ol class="blog-list">
+@foreach (var post in Model.BlogPosts)
+{
+    <li class="blog-list-item">
+        <h2><a href="@post.Url">@post.Title</a></h2>
+        <p class="blog-meta">
+            <time datetime="@post.Date.ToString("yyyy-MM-dd")">@post.Date.ToString("MMMM d, yyyy")</time>
+            @if (!string.IsNullOrWhiteSpace(post.Author))
+            {
+                <span> &middot; @post.Author</span>
+            }
+        </p>
+        @if (!string.IsNullOrWhiteSpace(post.Summary))
+        {
+            <p>@post.Summary</p>
+        }
+    </li>
+}
+</ol>

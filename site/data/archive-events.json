@@ -1,0 +1,90 @@
+{
+  "events": [
+    {
+      "year": "2026",
+      "title": "TechBash 2026",
+      "dates": "October 13-16, 2026",
+      "venue": "Kalahari Resorts & Conventions, Pocono Manor, PA",
+      "summary": "Four days of workshops, keynotes by Amy Norris and Jeffrey Palermo, breakout sessions, and community events at Kalahari Resorts."
+    },
+    {
+      "year": "2025",
+      "title": "TechBash 2025",
+      "dates": "November 4-7, 2025",
+      "venue": "Kalahari Resorts & Conventions, Pocono Manor, PA",
+      "summary": "TechBash returned to Kalahari Resorts for four days of workshops, breakout sessions, and community connection."
+    },
+    {
+      "year": "2024",
+      "title": "TechBash 2024",
+      "dates": "September 24-27, 2024",
+      "venue": "Kalahari Resorts & Conventions, Pocono Manor, PA",
+      "summary": "An autumn conference edition featuring Tuesday workshops, multi-track sessions, and Family Day at Kalahari."
+    },
+    {
+      "year": "2023",
+      "title": "TechBash 2023",
+      "dates": "November 7-10, 2023",
+      "venue": "Kalahari Resorts & Conventions, Pocono Manor, PA",
+      "summary": "Four days of developer education, hands-on workshops, and community networking in the Poconos."
+    },
+    {
+      "year": "2022",
+      "title": "TechBash 2022",
+      "dates": "November 8-11, 2022",
+      "venue": "Kalahari Resorts & Conventions, Pocono Manor, PA",
+      "summary": "TechBash's triumphant in-person return after the 2020-2021 pandemic pause."
+    },
+    {
+      "year": "2019",
+      "title": "TechBash 2019",
+      "dates": "November 12-15, 2019",
+      "venue": "Kalahari Resorts & Conventions, Pocono Manor, PA",
+      "summary": "Expanded to four days with full-day workshops, keynotes including Jeffrey T. Fritz, and recorded sessions."
+    },
+    {
+      "year": "2018",
+      "title": "TechBash 2018",
+      "dates": "October 2-5, 2018",
+      "venue": "Kalahari Resorts & Conventions, Pocono Manor, PA",
+      "summary": "Three days of sessions plus workshops and community events in the Poconos."
+    },
+    {
+      "year": "2017",
+      "title": "TechBash 2017",
+      "dates": "October 4-6, 2017",
+      "venue": "Kalahari Resorts & Conventions, Pocono Manor, PA",
+      "summary": "TechBash's second annual conference at Kalahari Resorts, featuring speakers including Donovan Brown, Scott Allen, and Lee Brandt.",
+      "speakers": [
+        { "name": "Chris Houdeshell", "photo": "/images/archive/2017/speakers/chrishoudeshell.jpg" },
+        { "name": "Dave Voyles", "photo": "/images/archive/2017/speakers/davevoyles.jpg" },
+        { "name": "Donovan Brown", "photo": "/images/archive/2017/speakers/donovanbrown.jpg" },
+        { "name": "Joseph Guadagno", "photo": "/images/archive/2017/speakers/josephguadagno.jpg" },
+        { "name": "Lee Brandt", "photo": "/images/archive/2017/speakers/leebrandt.png" },
+        { "name": "Scott Allen", "photo": "/images/archive/2017/speakers/scottallen.jpg" }
+      ],
+      "sponsors": [
+        { "name": "Aspire", "logo": "/images/archive/2017/sponsors/aspire.jpg" },
+        { "name": "BlueMetal", "logo": "/images/archive/2017/sponsors/bluemetal.jpg" },
+        { "name": "CODE Magazine", "logo": "/images/archive/2017/sponsors/code-magazine.jpg" },
+        { "name": "CodeValue", "logo": "/images/archive/2017/sponsors/codevalue.jpg" },
+        { "name": "Docker", "logo": "/images/archive/2017/sponsors/docker.jpg" },
+        { "name": "eMoney", "logo": "/images/archive/2017/sponsors/emoney-blue.jpg" },
+        { "name": "HomeNet", "logo": "/images/archive/2017/sponsors/homenet.jpg" },
+        { "name": "Jewelbots", "logo": "/images/archive/2017/sponsors/jewelbots.jpg" },
+        { "name": "LEADTOOLS", "logo": "/images/archive/2017/sponsors/leadtools.jpg" },
+        { "name": "Modis", "logo": "/images/archive/2017/sponsors/modis.jpg" },
+        { "name": "Octopus Deploy", "logo": "/images/archive/2017/sponsors/octopus-deploy.jpg" },
+        { "name": "Quicken Loans", "logo": "/images/archive/2017/sponsors/quickenloans.jpg" },
+        { "name": "TechEvents.net", "logo": "/images/archive/2017/sponsors/techeventsnet.jpg" }
+      ]
+    },
+    {
+      "year": "2016",
+      "title": "TechBash 2016",
+      "dates": "September 28-30, 2016",
+      "venue": "Kalahari Resorts & Conventions, Pocono Manor, PA",
+      "summary": "The inaugural TechBash developer conference founded to bring a regional software developer conference to the Northeast US."
+    }
+  ]
+}

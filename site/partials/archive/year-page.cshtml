@@ -1,0 +1,142 @@
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var year = Model.Get("year", "");
+    var eventsData = Model.Data.GetData("archive-events.json").GetProperty("events");
+    var materialsData = Model.Data.GetData("archive-materials.json");
+    var schedulesData = Model.Data.GetData("archive-schedules.json").GetProperty("schedules");
+
+    System.Text.Json.JsonElement? currentEvent = null;
+    foreach (var ev in eventsData.EnumerateArray())
+    {
+        if (ev.GetProperty("year").GetString() == year)
+        {
+            currentEvent = ev;
+            break;
+        }
+    }
+
+    System.Text.Json.JsonElement? yearMaterials = null;
+    foreach (var m in materialsData.EnumerateArray())
+    {
+        if (m.GetProperty("year").GetString() == year)
+        {
+            yearMaterials = m;
+            break;
+        }
+    }
+
+    System.Text.Json.JsonElement? yearSchedule = null;
+    foreach (var s in schedulesData.EnumerateArray())
+    {
+        if (s.GetProperty("year").GetString() == year)
+        {
+            yearSchedule = s;
+            break;
+        }
+    }
+}
+<nav class="archive-nav" aria-label="Archive years">
+    <a href="/archive/">All Years</a>
+    @foreach (var ev in eventsData.EnumerateArray())
+    {
+        var y = ev.GetProperty("year").GetString() ?? "";
+        <a href="/@y/" @(y == year ? "aria-current=\"page\"" : "")>@y</a>
+    }
+</nav>
+
+@if (currentEvent.HasValue)
+{
+    var ev = currentEvent.Value;
+    <p class="eyebrow">TechBash Historical Archive</p>
+    <h1>@ev.GetProperty("title").GetString()</h1>
+    <p><strong>Dates:</strong> @ev.GetProperty("dates").GetString() &middot; <strong>Venue:</strong> @ev.GetProperty("venue").GetString()</p>
+    <p>@ev.GetProperty("summary").GetString()</p>
+
+    if (ev.TryGetProperty("speakers", out var speakers) && speakers.GetArrayLength() > 0)
+    {
+        <h2>Featured Archived Speakers</h2>
+        <div class="archive-media-grid">
+            @foreach (var sp in speakers.EnumerateArray())
+            {
+                <div class="archive-person-card">
+                    <img src="@sp.GetProperty("photo").GetString()" alt="@sp.GetProperty("name").GetString()" loading="lazy" />
+                    <strong>@sp.GetProperty("name").GetString()</strong>
+                </div>
+            }
+        </div>
+    }
+
+    if (ev.TryGetProperty("sponsors", out var sponsors) && sponsors.GetArrayLength() > 0)
+    {
+        <h2>Archived Sponsors</h2>
+        <div class="sponsor-grid">
+            @foreach (var sp in sponsors.EnumerateArray())
+            {
+                <div class="sponsor-card">
+                    <img src="@sp.GetProperty("logo").GetString()" alt="@sp.GetProperty("name").GetString()" loading="lazy" />
+                </div>
+            }
+        </div>
+    }
+}
+else
+{
+    <h1>TechBash @year Archive</h1>
+}
+
+@if (yearSchedule.HasValue && yearSchedule.Value.TryGetProperty("days", out var days) && days.GetArrayLength() > 0)
+{
+    <h2>Archived Schedule</h2>
+    @foreach (var day in days.EnumerateArray())
+    {
+        <h3>@day.GetProperty("date").GetString()</h3>
+        <div class="archive-table-wrap">
+            <table class="archive-table">
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Session</th>
+                        <th>Speakers</th>
+                        <th>Room</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var session in day.GetProperty("sessions").EnumerateArray())
+                    {
+                        var speakerNames = new List<string>();
+                        if (session.TryGetProperty("speakers", out var spList))
+                        {
+                            foreach (var sName in spList.EnumerateArray())
+                            {
+                                var val = sName.GetString();
+                                if (!string.IsNullOrWhiteSpace(val)) speakerNames.Add(val);
+                            }
+                        }
+                        <tr>
+                            <td>@(session.TryGetProperty("time", out var t) ? t.GetString() : "")</td>
+                            <td>@(session.TryGetProperty("title", out var ttl) ? ttl.GetString() : "")</td>
+                            <td>@string.Join(", ", speakerNames)</td>
+                            <td>@(session.TryGetProperty("room", out var r) ? r.GetString() : "")</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+}
+
+@if (yearMaterials.HasValue && yearMaterials.Value.TryGetProperty("items", out var items) && items.GetArrayLength() > 0)
+{
+    var repo = yearMaterials.Value.GetProperty("repository").GetString() ?? "";
+    var branch = yearMaterials.Value.GetProperty("branch").GetString() ?? "main";
+    <h2>Session Materials &amp; Slides</h2>
+    <p>Archived speaker slides and code samples from <a href="https://github.com/@repo" target="_blank" rel="noopener noreferrer">github.com/@repo</a>:</p>
+    <ul>
+        @foreach (var item in items.EnumerateArray())
+        {
+            var title = item.GetProperty("title").GetString() ?? "";
+            var itemPath = Uri.EscapeDataString(item.GetProperty("path").GetString() ?? "").Replace("%2F", "/");
+            <li><a href="https://github.com/@repo/tree/@branch/@itemPath" target="_blank" rel="noopener noreferrer">@title</a></li>
+        }
+    </ul>
+}

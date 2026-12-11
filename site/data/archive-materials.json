@@ -1,0 +1,814 @@
+[
+    {
+        "year":  "2016",
+        "repository":  "TechBash/TechBash2016",
+        "branch":  "master",
+        "items":  [
+                      {
+                          "title":  "Azure Web Apps",
+                          "path":  "Azure Web Apps"
+                      },
+                      {
+                          "title":  "C# 6 New Language Features",
+                          "path":  "C# 6 New Language Features"
+                      },
+                      {
+                          "title":  "CQRS - Crack for Architecture Addicts",
+                          "path":  "CQRS - Crack for Architecture Addicts"
+                      },
+                      {
+                          "title":  "Defense Against The Dark Arts",
+                          "path":  "Defense Against The Dark Arts"
+                      },
+                      {
+                          "title":  "Escape from Serverland with Webtask",
+                          "path":  "Escape from Serverland with Webtask"
+                      },
+                      {
+                          "title":  "Exploring Domain-Driven Design Implementation Patterns in .NET",
+                          "path":  "Exploring Domain-Driven Design Implementation Patterns in .NET"
+                      },
+                      {
+                          "title":  "From Mobile First to Offline First",
+                          "path":  "From Mobile First to Offline First"
+                      },
+                      {
+                          "title":  "Getting started with EF Core",
+                          "path":  "Getting started with EF Core"
+                      },
+                      {
+                          "title":  "How OSS is changing the world",
+                          "path":  "How OSS is changing the world"
+                      },
+                      {
+                          "title":  "Impostor-Syndrome",
+                          "path":  "Impostor-Syndrome"
+                      },
+                      {
+                          "title":  "Ionic 2 Building Mobile Apps With the Ionic Framework and AngularJS",
+                          "path":  "Ionic 2 Building Mobile Apps With the Ionic Framework and AngularJS"
+                      },
+                      {
+                          "title":  "Is Your API Leaking",
+                          "path":  "Is Your API Leaking"
+                      },
+                      {
+                          "title":  "Learn A New Language Go",
+                          "path":  "Learn A New Language Go"
+                      },
+                      {
+                          "title":  "Microservices and Actor Models with Azure Service Fabric",
+                          "path":  "Microservices and Actor Models with Azure Service Fabric"
+                      },
+                      {
+                          "title":  "Microsoft Azure Machine Learning for the Absolute Beginner",
+                          "path":  "Microsoft Azure Machine Learning for the Absolute Beginner"
+                      },
+                      {
+                          "title":  "Refactoring to a S.O.L.I.D. Foundation",
+                          "path":  "Refactoring to a S.O.L.I.D. Foundation"
+                      },
+                      {
+                          "title":  "Robot Royal Rumble",
+                          "path":  "Robot Royal Rumble"
+                      },
+                      {
+                          "title":  "Roslyn and You",
+                          "path":  "Roslyn and You"
+                      },
+                      {
+                          "title":  "Rx In Action",
+                          "path":  "Rx In Action"
+                      },
+                      {
+                          "title":  "The Road to the White House goes through the Cloud",
+                          "path":  "The Road to the White House goes through the Cloud"
+                      },
+                      {
+                          "title":  "What\u0027s New In CSharp 7",
+                          "path":  "What\u0027s New In CSharp 7"
+                      }
+                  ]
+    },
+    {
+        "year":  "2017",
+        "repository":  "TechBash/TechBash2017",
+        "branch":  "master",
+        "items":  [
+                      {
+                          "title":  "ASPNet On All Devices - Sam Basu",
+                          "path":  "ASPNet On All Devices - Sam Basu"
+                      },
+                      {
+                          "title":  "Angular-4-With-Firebase-Annie-Bougie",
+                          "path":  "Angular-4-With-Firebase-Annie-Bougie"
+                      },
+                      {
+                          "title":  "Beautiful-RESTful-APIs-with-AspNetCore-NateBarbettini",
+                          "path":  "Beautiful-RESTful-APIs-with-AspNetCore-NateBarbettini"
+                      },
+                      {
+                          "title":  "Bot-Tender A Chat Bot Walks into a Bar",
+                          "path":  "Bot-Tender A Chat Bot Walks into a Bar"
+                      },
+                      {
+                          "title":  "Building an IoT Massive Multiplayer Game in 60 Minutes - Eran Stiller",
+                          "path":  "Building an IoT Massive Multiplayer Game in 60 Minutes - Eran Stiller"
+                      },
+                      {
+                          "title":  "Core-Azure-Solutions-Josh-Garverick",
+                          "path":  "Core-Azure-Solutions-Josh-Garverick"
+                      },
+                      {
+                          "title":  "Dependency-Injection-Jeremy-Clark",
+                          "path":  "Dependency-Injection-Jeremy-Clark"
+                      },
+                      {
+                          "title":  "Flying High with Xamarin - Sam Basu",
+                          "path":  "Flying High with Xamarin - Sam Basu"
+                      },
+                      {
+                          "title":  "Graduation-from-Bootstrap-with-help-from-Atomic-Design--Danny-Brown",
+                          "path":  "Graduation-from-Bootstrap-with-help-from-Atomic-Design--Danny-Brown"
+                      },
+                      {
+                          "title":  "Intro-to-React-Ambrose-Little",
+                          "path":  "Intro-to-React-Ambrose-Little"
+                      },
+                      {
+                          "title":  "Intro-to-React-with-Mobx-Ambrose-Little",
+                          "path":  "Intro-to-React-with-Mobx-Ambrose-Little"
+                      },
+                      {
+                          "title":  "IoT-Alon-Fliess",
+                          "path":  "IoT-Alon-Fliess"
+                      },
+                      {
+                          "title":  "Keynote Wednesday",
+                          "path":  "Keynote Wednesday"
+                      },
+                      {
+                          "title":  "Lean-\u0026-Mean-Applications-Docker-EE-Golang",
+                          "path":  "Lean-\u0026-Mean-Applications-Docker-EE-Golang"
+                      },
+                      {
+                          "title":  "Modernize-ASP.NET-Apps-with-Docker",
+                          "path":  "Modernize-ASP.NET-Apps-with-Docker"
+                      },
+                      {
+                          "title":  "Task-Await-JeremyClark",
+                          "path":  "Task-Await-JeremyClark"
+                      },
+                      {
+                          "title":  "Which-Azure-DB-Annie-Bougie",
+                          "path":  "Which-Azure-DB-Annie-Bougie"
+                      },
+                      {
+                          "title":  "Windows-Container-Orchestration-With-Kubernetes-Jason-van-Brackel",
+                          "path":  "Windows-Container-Orchestration-With-Kubernetes-Jason-van-Brackel"
+                      },
+                      {
+                          "title":  "azure-dotnet-developers",
+                          "path":  "azure-dotnet-developers"
+                      },
+                      {
+                          "title":  "opinionated-aspnet",
+                          "path":  "opinionated-aspnet"
+                      }
+                  ]
+    },
+    {
+        "year":  "2018",
+        "repository":  "TechBash/TechBash2018",
+        "branch":  "master",
+        "items":  [
+                      {
+                          "title":  "AngularForRankBeginners",
+                          "path":  "AngularForRankBeginners"
+                      },
+                      {
+                          "title":  "CSS In A Component Based World",
+                          "path":  "CSS In A Component Based World"
+                      },
+                      {
+                          "title":  "Chatbots-from-idea-to-production",
+                          "path":  "Chatbots-from-idea-to-production"
+                      },
+                      {
+                          "title":  "Defense Against the Dark Arts",
+                          "path":  "Defense Against the Dark Arts"
+                      },
+                      {
+                          "title":  "Dockerize an ASP.NET Core 2.1 Application",
+                          "path":  "Dockerize an ASP.NET Core 2.1 Application"
+                      },
+                      {
+                          "title":  "Enterprise Serverless",
+                          "path":  "Enterprise Serverless"
+                      },
+                      {
+                          "title":  "Feed Your Inner Data Scientist - JS Visualization tools",
+                          "path":  "Feed Your Inner Data Scientist - JS Visualization tools"
+                      },
+                      {
+                          "title":  "Intro to the Microsoft Bot Framework",
+                          "path":  "Intro to the Microsoft Bot Framework"
+                      },
+                      {
+                          "title":  "Microsoft Cognitive Services - Adding AI Smarts to your Software Solutions",
+                          "path":  "Microsoft Cognitive Services - Adding AI Smarts to your Software Solutions"
+                      },
+                      {
+                          "title":  "Mocking-dotNET-without-Hurting-Its-Feelings",
+                          "path":  "Mocking-dotNET-without-Hurting-Its-Feelings"
+                      },
+                      {
+                          "title":  "OOPinTypeScript",
+                          "path":  "OOPinTypeScript"
+                      },
+                      {
+                          "title":  "Optimizing React",
+                          "path":  "Optimizing React"
+                      },
+                      {
+                          "title":  "Patterns for Building a Chatbot that doesn\u0027t Suck",
+                          "path":  "Patterns for Building a Chatbot that doesn\u0027t Suck"
+                      },
+                      {
+                          "title":  "Programming the Blockchain with .NET Core",
+                          "path":  "Programming the Blockchain with .NET Core"
+                      },
+                      {
+                          "title":  "Say Yes to NoSQL for NET SQL Developer",
+                          "path":  "Say Yes to NoSQL for NET SQL Developer"
+                      },
+                      {
+                          "title":  "The Future Of C#",
+                          "path":  "The Future Of C#"
+                      },
+                      {
+                          "title":  "Whats New In Visual Studio and C#",
+                          "path":  "Whats New In Visual Studio and C#"
+                      },
+                      {
+                          "title":  "Why-Loop-JavaScript-Map-Filter-Reduce",
+                          "path":  "Why-Loop-JavaScript-Map-Filter-Reduce"
+                      },
+                      {
+                          "title":  "devops-workshop",
+                          "path":  "devops-workshop"
+                      },
+                      {
+                          "title":  "fragile-how-agile-falls-apart-and-what-you-can-do-to-hold-it-all-together",
+                          "path":  "fragile-how-agile-falls-apart-and-what-you-can-do-to-hold-it-all-together"
+                      },
+                      {
+                          "title":  "serverless-schemaless",
+                          "path":  "serverless-schemaless"
+                      }
+                  ]
+    },
+    {
+        "year":  "2019",
+        "repository":  "TechBash/techbash2019",
+        "branch":  "master",
+        "items":  [
+                      {
+                          "title":  "Architecting CosmosDB Solutions",
+                          "path":  "Architecting CosmosDB Solutions"
+                      },
+                      {
+                          "title":  "Async Streams",
+                          "path":  "Async Streams"
+                      },
+                      {
+                          "title":  "AzureTradeoffs",
+                          "path":  "AzureTradeoffs.md"
+                      },
+                      {
+                          "title":  "Be a Hero On Day 1 With ASP.Net Boilerplate",
+                          "path":  "Be a Hero On Day 1 With ASP.Net Boilerplate"
+                      },
+                      {
+                          "title":  "BluetoothLE Prototyping on the RaspberryPi",
+                          "path":  "BluetoothLE Prototyping on the RaspberryPi"
+                      },
+                      {
+                          "title":  "Defense Against the Dark Arts",
+                          "path":  "Defense Against the Dark Arts"
+                      },
+                      {
+                          "title":  "DotNet-PastPresentFuture",
+                          "path":  "DotNet-PastPresentFuture.pptx"
+                      },
+                      {
+                          "title":  "Event-Driven Architecture in the Cloud - TechBash",
+                          "path":  "Event-Driven Architecture in the Cloud - TechBash.pdf"
+                      },
+                      {
+                          "title":  "Getting Started with Go",
+                          "path":  "Getting Started with Go"
+                      },
+                      {
+                          "title":  "Graphing Your Way Through the Cosmos",
+                          "path":  "Graphing Your Way Through the Cosmos.md"
+                      },
+                      {
+                          "title":  "IHaveASecret",
+                          "path":  "IHaveASecret"
+                      },
+                      {
+                          "title":  "PostmanDelivers",
+                          "path":  "PostmanDelivers"
+                      },
+                      {
+                          "title":  "Real-Time Apps with SignalR",
+                          "path":  "Real-Time Apps with SignalR"
+                      },
+                      {
+                          "title":  "Recovery by Design A Postmortem Adventure",
+                          "path":  "Recovery by Design A Postmortem Adventure.pdf"
+                      },
+                      {
+                          "title":  "Serverless in Action - TechBash",
+                          "path":  "Serverless in Action - TechBash.pdf"
+                      },
+                      {
+                          "title":  "The Next Frontier - Conversational Bots",
+                          "path":  "The Next Frontier - Conversational Bots"
+                      },
+                      {
+                          "title":  "Time Travelling Data",
+                          "path":  "Time Travelling Data"
+                      },
+                      {
+                          "title":  "Unit Testing",
+                          "path":  "Unit Testing"
+                      },
+                      {
+                          "title":  "Why Developers Should Love PowerShell",
+                          "path":  "Why Developers Should Love PowerShell"
+                      },
+                      {
+                          "title":  "automated-database-deployments",
+                          "path":  "automated-database-deployments.md"
+                      },
+                      {
+                          "title":  "get-to-green",
+                          "path":  "get-to-green.md"
+                      },
+                      {
+                          "title":  "how-fast-is-my-app",
+                          "path":  "how-fast-is-my-app.md"
+                      },
+                      {
+                          "title":  "introduction-to-actor-model-and-akka-dotnet",
+                          "path":  "introduction-to-actor-model-and-akka-dotnet.md"
+                      },
+                      {
+                          "title":  "the-joys-of-functional-testing-with-specflow",
+                          "path":  "the-joys-of-functional-testing-with-specflow.md"
+                      },
+                      {
+                          "title":  "vs-code-all-the-things",
+                          "path":  "vs-code-all-the-things.md"
+                      },
+                      {
+                          "title":  "workshop-modernizing-to-dotnet-core",
+                          "path":  "workshop-modernizing-to-dotnet-core.md"
+                      }
+                  ]
+    },
+    {
+        "year":  "2022",
+        "repository":  "TechBash/techbash2022",
+        "branch":  "main",
+        "items":  [
+                      {
+                          "title":  "TalkSlidesDemos/DieHard",
+                          "path":  "TalkSlidesDemos/DieHard.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/EventSourcingArchitectureServerlessEcommerce",
+                          "path":  "TalkSlidesDemos/EventSourcingArchitectureServerlessEcommerce.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Everything New In CSharp 11",
+                          "path":  "TalkSlidesDemos/Everything New In CSharp 11"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/GettingUpToSpeed",
+                          "path":  "TalkSlidesDemos/GettingUpToSpeed.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Introduction to Python for DotNet Developers",
+                          "path":  "TalkSlidesDemos/Introduction to Python for DotNet Developers.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Kill-All-Mutants-Slides",
+                          "path":  "TalkSlidesDemos/Kill-All-Mutants-Slides.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/LessonsLearned",
+                          "path":  "TalkSlidesDemos/LessonsLearned.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/NoSQLPrimerForDevelopers",
+                          "path":  "TalkSlidesDemos/NoSQLPrimerForDevelopers.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Practical Guide To Go",
+                          "path":  "TalkSlidesDemos/Practical Guide To Go"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Representing and Accessing Data That Changes Over Time",
+                          "path":  "TalkSlidesDemos/Representing and Accessing Data That Changes Over Time.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/StandBackImGoingToTryDataScience",
+                          "path":  "TalkSlidesDemos/StandBackImGoingToTryDataScience.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/TechBash2022_IForOneTrustRobotOverlords",
+                          "path":  "TalkSlidesDemos/TechBash2022_IForOneTrustRobotOverlords.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Unlock the power of your browser\u0027s development tools",
+                          "path":  "TalkSlidesDemos/Unlock the power of your browser\u0027s development tools.md"
+                      }
+                  ]
+    },
+    {
+        "year":  "2023",
+        "repository":  "TechBash/techbash2023",
+        "branch":  "main",
+        "items":  [
+                      {
+                          "title":  "TalkSlidesDemos/AI dev tools don\u0027t understand us",
+                          "path":  "TalkSlidesDemos/AI dev tools don\u0027t understand us.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Accessibility Testing 101 - Erissa Duvall",
+                          "path":  "TalkSlidesDemos/Accessibility Testing 101 - Erissa Duvall.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Bob Walker - Building, Testing, and Releasing_ The Importance of Continuous Delivery",
+                          "path":  "TalkSlidesDemos/Bob Walker - Building, Testing, and Releasing_ The Importance of Continuous Delivery.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Bob Walker - Multi-Tenancy Architecture Lessons Learned",
+                          "path":  "TalkSlidesDemos/Bob Walker - Multi-Tenancy Architecture Lessons Learned.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Bob Walker - Realistic DevOps Goals",
+                          "path":  "TalkSlidesDemos/Bob Walker - Realistic DevOps Goals.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Build Your Own Personal GPT - Marc Brosey - Slide Deck",
+                          "path":  "TalkSlidesDemos/Build Your Own Personal GPT - Marc Brosey - Slide Deck.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Chart your course",
+                          "path":  "TalkSlidesDemos/Chart your course.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Confidence on the Web - browser test automation - Zac ODonnell",
+                          "path":  "TalkSlidesDemos/Confidence on the Web - browser test automation - Zac ODonnell.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Decision Buy-In Algorithm",
+                          "path":  "TalkSlidesDemos/Decision Buy-In Algorithm.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Do You Know Where Your Secrets Are_ - Secrets Management Maturity Model - TechBash",
+                          "path":  "TalkSlidesDemos/Do You Know Where Your Secrets Are_ - Secrets Management Maturity Model - TechBash.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Get Started Contributing to MS Learn - TechBash2023",
+                          "path":  "TalkSlidesDemos/Get Started Contributing to MS Learn - TechBash2023.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Getting Good at Code Reviews - TechBash 2023",
+                          "path":  "TalkSlidesDemos/Getting Good at Code Reviews - TechBash 2023.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Guadagno-CommunicationIsHardMakeItBetterWithAzureCommunicationServices",
+                          "path":  "TalkSlidesDemos/Guadagno-CommunicationIsHardMakeItBetterWithAzureCommunicationServices.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Guadagno-DevContainers-WhatAreTheyAndWhyYouNeedThem",
+                          "path":  "TalkSlidesDemos/Guadagno-DevContainers-WhatAreTheyAndWhyYouNeedThem.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Guadagno-UsingAzureKeyVaultsToProtectYourApplicationSecrets",
+                          "path":  "TalkSlidesDemos/Guadagno-UsingAzureKeyVaultsToProtectYourApplicationSecrets.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Heather Floyd - We All Belong in Tech-TechBash2023",
+                          "path":  "TalkSlidesDemos/Heather Floyd - We All Belong in Tech-TechBash2023.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Heather Floyd - Web Resources - TechBash 2023",
+                          "path":  "TalkSlidesDemos/Heather Floyd - Web Resources - TechBash 2023.url"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Introduction to Accessibility - Erissa Duvall",
+                          "path":  "TalkSlidesDemos/Introduction to Accessibility - Erissa Duvall.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Mike Rapa - Browser Development Tools",
+                          "path":  "TalkSlidesDemos/Mike Rapa - Browser Development Tools.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Mike Rapa - Python for .Net Developers",
+                          "path":  "TalkSlidesDemos/Mike Rapa - Python for .Net Developers.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Nicole Tibaldi - Teaching is Learning",
+                          "path":  "TalkSlidesDemos/Nicole Tibaldi - Teaching is Learning"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Nicole Tibaldi - Up and to the right",
+                          "path":  "TalkSlidesDemos/Nicole Tibaldi - Up and to the right"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/PWA Workshop",
+                          "path":  "TalkSlidesDemos/PWA Workshop.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Santosh-Hari-Azure-Cognitive-Services-Containers",
+                          "path":  "TalkSlidesDemos/Santosh-Hari-Azure-Cognitive-Services-Containers.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/SantoshHariAzureCognitiveServicesContainers",
+                          "path":  "TalkSlidesDemos/SantoshHariAzureCognitiveServicesContainers.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Sarah-Dutkiewicz-From-Legacy-Monolith-to-Microservices-via-EventStorming",
+                          "path":  "TalkSlidesDemos/Sarah-Dutkiewicz-From-Legacy-Monolith-to-Microservices-via-EventStorming.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Scaling Security_ What Shifting Left Was Supposed To Mean- Dwayne McDaniel - TechBash",
+                          "path":  "TalkSlidesDemos/Scaling Security_ What Shifting Left Was Supposed To Mean- Dwayne McDaniel - TechBash.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Security Does Not Need To Be Fun_ Ignoring OWASP To Have A Terrible Time - Dwayne McDaniel - TechBash",
+                          "path":  "TalkSlidesDemos/Security Does Not Need To Be Fun_ Ignoring OWASP To Have A Terrible Time - Dwayne McDaniel - TechBash.pptx"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Unleashing the Potential- Harnessing the Advantages of ADHD and Autism Traits (Gaines Kergosien)",
+                          "path":  "TalkSlidesDemos/Unleashing the Potential- Harnessing the Advantages of ADHD and Autism Traits (Gaines Kergosien).pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Your Laptop is a Terrible Dev Machine - Dedac",
+                          "path":  "TalkSlidesDemos/Your Laptop is a Terrible Dev Machine - Dedac.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/from-zero-to-hero",
+                          "path":  "TalkSlidesDemos/from-zero-to-hero.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/intro-pwa",
+                          "path":  "TalkSlidesDemos/intro-pwa.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/one-app-multiple-platforms",
+                          "path":  "TalkSlidesDemos/one-app-multiple-platforms.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/solidjs",
+                          "path":  "TalkSlidesDemos/solidjs.md"
+                      }
+                  ]
+    },
+    {
+        "year":  "2024",
+        "repository":  "TechBash/techbash2024",
+        "branch":  "main",
+        "items":  [
+                      {
+                          "title":  "TalkSlidesDemos/5 Stages of Being Laid Off - Rae",
+                          "path":  "TalkSlidesDemos/5 Stages of Being Laid Off - Rae.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/ADevsGuideToKubernetesSecurity",
+                          "path":  "TalkSlidesDemos/ADevsGuideToKubernetesSecurity.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/AI for developers",
+                          "path":  "TalkSlidesDemos/AI for developers"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Accessibility Testing with Screen Readers \u0026 More",
+                          "path":  "TalkSlidesDemos/Accessibility Testing with Screen Readers \u0026 More"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Asynchronous-JavaScript-Livin-On-A-Prayer",
+                          "path":  "TalkSlidesDemos/Asynchronous-JavaScript-Livin-On-A-Prayer.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Avoiding Common Pitfalls with async await",
+                          "path":  "TalkSlidesDemos/Avoiding Common Pitfalls with async await"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Azure Document Intelligence",
+                          "path":  "TalkSlidesDemos/Azure Document Intelligence"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Become a logging hero",
+                          "path":  "TalkSlidesDemos/Become a logging hero"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Browser Dev Tools",
+                          "path":  "TalkSlidesDemos/Browser Dev Tools"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/CastleDefense101",
+                          "path":  "TalkSlidesDemos/CastleDefense101.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Design Patterns Are Not Dead",
+                          "path":  "TalkSlidesDemos/Design Patterns Are Not Dead.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/DevEx and Platform Engineering",
+                          "path":  "TalkSlidesDemos/DevEx and Platform Engineering.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Firebase and Netlify through robot fighting app",
+                          "path":  "TalkSlidesDemos/Firebase and Netlify through robot fighting app"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/First-time leadership mishaps - Nicole Tibaldi",
+                          "path":  "TalkSlidesDemos/First-time leadership mishaps - Nicole Tibaldi.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Gauntlet-DotNetTipsAndTricks",
+                          "path":  "TalkSlidesDemos/Gauntlet-DotNetTipsAndTricks"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Getting-Started-with-RAG",
+                          "path":  "TalkSlidesDemos/Getting-Started-with-RAG.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/How to Rock Your Frontend Apps with 10 Awesome CSS Features",
+                          "path":  "TalkSlidesDemos/How to Rock Your Frontend Apps with 10 Awesome CSS Features"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/How to make integration tests work for you instead of against you",
+                          "path":  "TalkSlidesDemos/How to make integration tests work for you instead of against you"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Leverage dotNET skills for AI with Semantic Kernel",
+                          "path":  "TalkSlidesDemos/Leverage dotNET skills for AI with Semantic Kernel"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Machine learning belongs in a museum!",
+                          "path":  "TalkSlidesDemos/Machine learning belongs in a museum!"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Notebooks in VS Code",
+                          "path":  "TalkSlidesDemos/Notebooks in VS Code"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Practical CS_ Memory Allocation (Jim Vomero)",
+                          "path":  "TalkSlidesDemos/Practical CS_ Memory Allocation (Jim Vomero).pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Public speaking workshop",
+                          "path":  "TalkSlidesDemos/Public speaking workshop.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Python for dotnet developers",
+                          "path":  "TalkSlidesDemos/Python for dotnet developers"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Streamlining Deployments - lessons from build paved paths",
+                          "path":  "TalkSlidesDemos/Streamlining Deployments - lessons from build paved paths.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/TacticsForBackgroundServicesDotNet",
+                          "path":  "TalkSlidesDemos/TacticsForBackgroundServicesDotNet"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/UnoFigmaSlides_SteveBilogan",
+                          "path":  "TalkSlidesDemos/UnoFigmaSlides_SteveBilogan.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/VS Code All the Things",
+                          "path":  "TalkSlidesDemos/VS Code All the Things"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Welcome to Management (Jim Vomero)",
+                          "path":  "TalkSlidesDemos/Welcome to Management (Jim Vomero).pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/What-Is-the_Azure-Dev-CLI",
+                          "path":  "TalkSlidesDemos/What-Is-the_Azure-Dev-CLI.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/What-To-Avoid-When-Writing-Unit-Test",
+                          "path":  "TalkSlidesDemos/What-To-Avoid-When-Writing-Unit-Test.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Windows UI Frameworks",
+                          "path":  "TalkSlidesDemos/Windows UI Frameworks"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/Writing-Testable-Code",
+                          "path":  "TalkSlidesDemos/Writing-Testable-Code.md"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/You are measuring productivity wrong",
+                          "path":  "TalkSlidesDemos/You are measuring productivity wrong.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/what-to-avoid-when-writing-unit-tests-minified",
+                          "path":  "TalkSlidesDemos/what-to-avoid-when-writing-unit-tests-minified.pdf"
+                      },
+                      {
+                          "title":  "TalkSlidesDemos/writing-testable-code-minified",
+                          "path":  "TalkSlidesDemos/writing-testable-code-minified.pdf"
+                      }
+                  ]
+    },
+    {
+        "year":  "2025",
+        "repository":  "TechBash/techbash2025",
+        "branch":  "main",
+        "items":  [
+                      {
+                          "title":  "ADO YAML Pipelines Workshop",
+                          "path":  "ADO YAML Pipelines Workshop"
+                      },
+                      {
+                          "title":  "Beyond Prompts - Unlocking the Transformational Side of AI",
+                          "path":  "Beyond Prompts - Unlocking the Transformational Side of AI"
+                      },
+                      {
+                          "title":  "Blameless-Postmortems",
+                          "path":  "Blameless-Postmortems"
+                      },
+                      {
+                          "title":  "Browser Dev Tools",
+                          "path":  "Browser Dev Tools"
+                      },
+                      {
+                          "title":  "Contain Your Enthusiasm - A Full Day with Containers and Kubernetes",
+                          "path":  "Contain Your Enthusiasm - A Full Day with Containers and Kubernetes"
+                      },
+                      {
+                          "title":  "Developer-Politics",
+                          "path":  "Developer-Politics"
+                      },
+                      {
+                          "title":  "Developing New W3C Web Platform Features",
+                          "path":  "Developing New W3C Web Platform Features"
+                      },
+                      {
+                          "title":  "FromConcertToCode_IoTBehindTaylorSwiftsFanDisplays",
+                          "path":  "FromConcertToCode_IoTBehindTaylorSwiftsFanDisplays"
+                      },
+                      {
+                          "title":  "Get Promoted",
+                          "path":  "Get Promoted"
+                      },
+                      {
+                          "title":  "Home Labbing on a Time Budget",
+                          "path":  "Home Labbing on a Time Budget"
+                      },
+                      {
+                          "title":  "Introduction to Kubernetes for Developers",
+                          "path":  "Introduction to Kubernetes for Developers"
+                      },
+                      {
+                          "title":  "Python for .net devs",
+                          "path":  "Python for .net devs"
+                      },
+                      {
+                          "title":  "Real-World Coding With AI",
+                          "path":  "Real-World Coding With AI"
+                      },
+                      {
+                          "title":  "Teaching Skills for Technical Experts",
+                          "path":  "Teaching Skills for Technical Experts"
+                      },
+                      {
+                          "title":  "Things you can do if you bite off more than you can chew",
+                          "path":  "Things you can do if you bite off more than you can chew"
+                      },
+                      {
+                          "title":  "Why We Don\u0027t Need More Women In Tech",
+                          "path":  "Why We Don\u0027t Need More Women In Tech"
+                      }
+                  ]
+    },
+    {
+        "year":  "2026",
+        "repository":  "TechBash/techbash2026",
+        "branch":  "main",
+        "items":  [
+
+                  ]
+    }
+]

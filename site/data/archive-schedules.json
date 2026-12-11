@@ -1,0 +1,4636 @@
+{
+  "schedules": [
+    {
+      "year": "2019",
+      "source": "https://sessionize.com/api/v2/6e77svoq/view/GridSmart?under=True",
+      "wayback": "https://web.archive.org/web/20191014212612/https://techbash.com/2019-schedule",
+      "days": [
+        {
+          "date": "Tuesday, November 12, 2019",
+          "sessions": [
+            {
+              "title": "Doing More with Serverless on Azure",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Sagewood",
+              "speakers": [
+                "Rich Ross"
+              ]
+            },
+            {
+              "title": "Intro to Web Components",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Ironwood",
+              "speakers": [
+                "John Riviello",
+                "Chris Lorenzo"
+              ]
+            },
+            {
+              "title": "Workshop: Modernizing Your Apps to .NET Core / .NET 5",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Aloeswood",
+              "speakers": [
+                "Sean Killeen"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "Wednesday, November 13, 2019",
+          "sessions": [
+            {
+              "title": "Learning at Lightspeed - Keeping Your Skills Current in an Open Source World",
+              "time": "8:30 am → 90 min",
+              "room": "Salon",
+              "speakers": [
+                "Jeffrey T. Fritz"
+              ]
+            },
+            {
+              "title": "morning break",
+              "time": "10:00 am → 20 min",
+              "room": "Attendee Lounge",
+              "speakers": []
+            },
+            {
+              "title": "Our Journey to DevOps at Microsoft",
+              "time": "10:20 am → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Daniel Redman"
+              ]
+            },
+            {
+              "title": "An Introduction to Akka.NET",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Sean Killeen"
+              ]
+            },
+            {
+              "title": "Angular 101: Anatomy of an Angular Application",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Nick Hodges"
+              ]
+            },
+            {
+              "title": "Upgrade your Exisiting Web APIs to ASP.NET Core APIs",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Jonathan \"J.\" Tower"
+              ]
+            },
+            {
+              "title": "I've got a secret (and I don't even know what it is)",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Bob Crowley"
+              ]
+            },
+            {
+              "title": "Getting Started with Docker",
+              "time": "11:30 am → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Tim Corey"
+              ]
+            },
+            {
+              "title": "The Joy of Functional Testing with SpecFlow",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Sean Killeen"
+              ]
+            },
+            {
+              "title": "TypeScript - Beyond the Basics",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Eric Potter"
+              ]
+            },
+            {
+              "title": "A Data Access Layer You're Proud of without Entity Framework",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Jonathan \"J.\" Tower"
+              ]
+            },
+            {
+              "title": "VS Code All the Things!!!",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Salon",
+              "speakers": []
+            },
+            {
+              "title": "The Impact of Diversity",
+              "time": "1:30 pm → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Danica Pascavage",
+                "Rachel Beard",
+                "Anna Bateman",
+                "'Tine Zekis"
+              ]
+            },
+            {
+              "title": "Automated Unit Testing Strategies",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            },
+            {
+              "title": "Introduction to Kubernetes with Azure Container Service (AKS)",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Jason van Brackel"
+              ]
+            },
+            {
+              "title": "Continuous Database Delivery",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Steven Grier"
+              ]
+            },
+            {
+              "title": "How UX Saves Devs Time, Money, and Sanity",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Debbie Levitt"
+              ]
+            },
+            {
+              "title": "afternoon break",
+              "time": "2:30 pm → 20 min",
+              "room": "Attendee Lounge",
+              "speakers": []
+            },
+            {
+              "title": "Full Stack Development with ASP.NET Core 3.1",
+              "time": "2:50 pm → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Jeffrey T. Fritz"
+              ]
+            },
+            {
+              "title": "Postman Delivers! A Deep Dive into API Testing.",
+              "time": "2:50 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Bob Crowley"
+              ]
+            },
+            {
+              "title": "Intro to Progressive Web Apps",
+              "time": "2:50 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Chris Lorenzo"
+              ]
+            },
+            {
+              "title": "From Developer to Data Scientist",
+              "time": "2:50 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Gaines Kergosien"
+              ]
+            },
+            {
+              "title": "Machine Learning the Easy Way: Azure Cognitive Services",
+              "time": "2:50 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Eric Potter"
+              ]
+            },
+            {
+              "title": "7 Habits of Highly Successful Developers",
+              "time": "4:00 pm → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Gaines Kergosien"
+              ]
+            },
+            {
+              "title": "Event-Driven Architecture in the Cloud",
+              "time": "4:00 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Chad Green"
+              ]
+            },
+            {
+              "title": "Static Sites are the New Black - Getting started building JAM Stack",
+              "time": "4:00 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Dan Fernandez"
+              ]
+            },
+            {
+              "title": "C# 8.0",
+              "time": "4:00 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "Rethinking Architecture: A Look at Macroservices",
+              "time": "4:00 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Chris Gardner"
+              ]
+            },
+            {
+              "title": "Welcome Reception",
+              "time": "7:00 pm → 120 min",
+              "room": "Attendee Lounge",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Thursday, November 14, 2019",
+          "sessions": [
+            {
+              "title": "From Razor to Blazor with ASP.NET Core",
+              "time": "9:00 am → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Bill Wolff"
+              ]
+            },
+            {
+              "title": "50 Visual Studio Tips and Tricks in 50 Minutes",
+              "time": "9:00 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jeffrey T. Fritz"
+              ]
+            },
+            {
+              "title": "Continuous Delivery with Azure Pipelines",
+              "time": "9:00 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Rich Ross"
+              ]
+            },
+            {
+              "title": "Bluetooth Prototyping with the Raspberry Pi",
+              "time": "9:00 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Roberto Hernández"
+              ]
+            },
+            {
+              "title": "Identity 101: How username/password got so complicated",
+              "time": "9:00 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Bobby Johnson"
+              ]
+            },
+            {
+              "title": "morning break",
+              "time": "10:00 am → 20 min",
+              "room": "Attendee Lounge",
+              "speakers": []
+            },
+            {
+              "title": ".Net: Past, Present and Future",
+              "time": "10:20 am → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "A Brave dotnet-new world: Using and building templates in .NET Core",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Sean Killeen"
+              ]
+            },
+            {
+              "title": "Async Streams",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Stephen Cleary"
+              ]
+            },
+            {
+              "title": "“Tech hiring is broken” is broken",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            },
+            {
+              "title": "Impostor Syndrome: Slaying the Beast",
+              "time": "11:30 am → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "'Tine Zekis"
+              ]
+            },
+            {
+              "title": "The Great C# Quiz Show",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Chris Gardner"
+              ]
+            },
+            {
+              "title": "Automating Your Database Deployments",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Bob Walker"
+              ]
+            },
+            {
+              "title": "Defense Against The Dark Arts: Application security and you",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            },
+            {
+              "title": "Wabi-Sabi your DevSecOps",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Brittany Greenfield"
+              ]
+            },
+            {
+              "title": "Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Salon",
+              "speakers": []
+            },
+            {
+              "title": "Get to Green: How to safely refactor legacy code",
+              "time": "1:30 pm → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Gene Gotimer"
+              ]
+            },
+            {
+              "title": "Recovery by Design: A Postmortem Adventure",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Chris Houdeshell"
+              ]
+            },
+            {
+              "title": "Observables From the Ground Up",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Nick Hodges"
+              ]
+            },
+            {
+              "title": "Getting Started with React",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Jess Chadwick"
+              ]
+            },
+            {
+              "title": "Taking a Continuous Career Development Approach: your next job search starts today!",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Jason Biser"
+              ]
+            },
+            {
+              "title": "afternoon break",
+              "time": "2:30 pm → 20 min",
+              "room": "Attendee Lounge",
+              "speakers": []
+            },
+            {
+              "title": "Real-Time Apps with SignalR",
+              "time": "2:50 pm → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Sam Basu"
+              ]
+            },
+            {
+              "title": "Ok google, ask Alexa how to make a bot",
+              "time": "2:50 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Michael Stonis"
+              ]
+            },
+            {
+              "title": "What's Happening in My App?",
+              "time": "2:50 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Joseph Guadagno"
+              ]
+            },
+            {
+              "title": "Have Your Pi and Eat It Too: .NET Core on Raspberry Pi",
+              "time": "2:50 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Cam Soper"
+              ]
+            },
+            {
+              "title": "Finding Your Voice: Disrupting the Norm",
+              "time": "2:50 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Kym Grant Horsey"
+              ]
+            },
+            {
+              "title": "Outrun the 🐻Performance Optimizations for Progressive Web Apps",
+              "time": "4:00 pm → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Chris Lorenzo"
+              ]
+            },
+            {
+              "title": "Containing the Madness - Strategies for moving from Monolith to Microservices",
+              "time": "4:00 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jason van Brackel"
+              ]
+            },
+            {
+              "title": "Single Page Architectures with VueJS and ASP.NET Core",
+              "time": "4:00 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": "How Fast Is My App? Performance Testing 101",
+              "time": "4:00 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Gene Gotimer"
+              ]
+            },
+            {
+              "title": "From Zero to Serverless",
+              "time": "4:00 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Chad Green"
+              ]
+            },
+            {
+              "title": "Community Roundtable",
+              "time": "5:00 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": []
+            },
+            {
+              "title": "Techbash Game Night",
+              "time": "7:00 pm - 11:05 pm",
+              "room": "Attendee Lounge",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "Friday, November 15, 2019",
+          "sessions": [
+            {
+              "title": "Zero to Eighty: Getting your testing initiative off the line",
+              "time": "9:00 am → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            },
+            {
+              "title": "Architecting CosmosDB Solutions",
+              "time": "9:00 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Stephen Cleary"
+              ]
+            },
+            {
+              "title": "Why Developers should love PowerShell",
+              "time": "9:00 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Kurt Kroeker"
+              ]
+            },
+            {
+              "title": "Code for Fun with Minecraft's Scripting Api",
+              "time": "9:00 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Chris Gomez"
+              ]
+            },
+            {
+              "title": "Common Data Problems Solved with Graphs Using Azure Cosmos DB Gremlin API",
+              "time": "9:00 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Chad Green"
+              ]
+            },
+            {
+              "title": "Take a Break! Martial Arts / Board Breaking",
+              "time": "9:00 am → 60 min",
+              "room": "Attendee Lounge",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            },
+            {
+              "title": "morning break",
+              "time": "10:00 am → 20 min",
+              "room": "Attendee Lounge",
+              "speakers": []
+            },
+            {
+              "title": "Getting started with React",
+              "time": "10:20 am → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Jess Chadwick"
+              ]
+            },
+            {
+              "title": "Comparing tradeoffs between Azure functions and Azure App Services (Web Apps)",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jamie Romanowski"
+              ]
+            },
+            {
+              "title": "Continuous Deployment of Mobile Apps using Microsoft AppCenter and DevOps",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Michael Stonis"
+              ]
+            },
+            {
+              "title": "Revisiting SOLID in C#",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Tim Corey"
+              ]
+            },
+            {
+              "title": "Avoiding Chaos in Azure",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Andy Schwam"
+              ]
+            },
+            {
+              "title": "Reptile Show",
+              "time": "10:20 am → 60 min",
+              "room": "Attendee Lounge",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            },
+            {
+              "title": "How Insightful! Grok Your ASP.NET Core Web Apps with Application Insights",
+              "time": "11:30 am → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Cam Soper"
+              ]
+            },
+            {
+              "title": "Serverless and Schemaless Development",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Bill Wolff"
+              ]
+            },
+            {
+              "title": "Time Travelling Data: SQL Server Temporal Tables",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Chad Green"
+              ]
+            },
+            {
+              "title": "Gender Inclusion as a Verb: Walking the Walk of Inclusion for All Genders",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "'Tine Zekis"
+              ]
+            },
+            {
+              "title": "Be a Hero on Day 1 with ASP.Net Boilerplate",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Lee Richardson"
+              ]
+            },
+            {
+              "title": "Application Development Workshop",
+              "time": "11:30 am → 60 min",
+              "room": "Attendee Lounge",
+              "speakers": [
+                "Anna Bateman"
+              ]
+            },
+            {
+              "title": "Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Salon",
+              "speakers": []
+            },
+            {
+              "title": "Taking React Full Circle: Porting to React Native and Electron",
+              "time": "1:30 pm → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Alice Brosey"
+              ]
+            },
+            {
+              "title": "Ready. Set. Go.",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            },
+            {
+              "title": "The Next Frontier - Conversational Bots",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Sam Basu"
+              ]
+            },
+            {
+              "title": "A Journey through Creating and Consuming Custom NuGet Package",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Chris Gardner"
+              ]
+            },
+            {
+              "title": "Engineering Challenge",
+              "time": "1:30 pm - 3:40 pm",
+              "room": "Attendee Lounge",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            },
+            {
+              "title": "Better Object Mapping in .NET with Dapper",
+              "time": "2:40 pm → 60 min",
+              "room": "Salon",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": "Help your Application Scale with Azure",
+              "time": "2:40 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Joseph Guadagno"
+              ]
+            },
+            {
+              "title": "Cure your fear of Git in about an hour",
+              "time": "2:40 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Chris Gomez"
+              ]
+            },
+            {
+              "title": "Securing Vue.js with OpenID Connect and OAuth",
+              "time": "2:40 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Bobby Johnson"
+              ]
+            },
+            {
+              "title": "Optimizing ReactJS",
+              "time": "2:40 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": []
+            },
+            {
+              "title": "Raindrops Journey, Scavanger Hunt, and Other Activities",
+              "time": "2:40 pm → 60 min",
+              "room": "Attendee Lounge",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2022",
+      "source": "https://sessionize.com/api/v2/ctem1mgm/view/GridSmart?under=True",
+      "wayback": "https://web.archive.org/web/20221204142059/https://techbash.com/schedule",
+      "days": [
+        {
+          "date": "Tuesday, November 8, 2022",
+          "sessions": [
+            {
+              "title": "Breakfast",
+              "time": "8:00 am → 60 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "Building and Deploying a New Cloud App from Scratch",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Joseph Guadagno"
+              ]
+            },
+            {
+              "title": "Drive Low-code Innovation with Pro-code Enterprise Development",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Rich Ross",
+                "James Stento"
+              ]
+            },
+            {
+              "title": "Gotcha Where I Want 'Cha : Building a React Native App with a GraphQL API",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Jamie Wright"
+              ]
+            },
+            {
+              "title": "Application Security, Basic, Intermediate, Advanced",
+              "time": "9:00 am - 1:00 pm",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            },
+            {
+              "title": "Lunch",
+              "time": "12:00 pm → 60 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "K3s - Half the Size, Twice as Awesome: Lightweight Kubernetes (Workshop)",
+              "time": "1:00 pm - 5:00 pm",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Chris Houdeshell"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "Wednesday, November 9, 2022",
+          "sessions": [
+            {
+              "title": "Breakfast",
+              "time": "7:30 am → 60 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "Is there #Stress in the world of #Tech? (A SoftSkillTalk)",
+              "time": "8:30 am → 90 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Crux Conception, M. Psych"
+              ]
+            },
+            {
+              "title": "Coffee Break",
+              "time": "10:00 am → 20 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "Application Architecture Patterns",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Joseph Guadagno"
+              ]
+            },
+            {
+              "title": "Snorkeling in MAUI",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Sam Basu"
+              ]
+            },
+            {
+              "title": "Building in the Cloud with Bicep",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "Continuous Performance via Query Store",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Chris Houdeshell"
+              ]
+            },
+            {
+              "title": "How To Get Started with gRPC",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Tim Corey"
+              ]
+            },
+            {
+              "title": "Real-Time Revolution: SignalR in Action",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": "Don’t Build a Distributed Monolith: How to Avoid Doing Microservices Completely Wrong",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Jonathan \"J.\" Tower"
+              ]
+            },
+            {
+              "title": "Animating your way into Jetpack Compose",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Aida Issayeva"
+              ]
+            },
+            {
+              "title": "I For One Welcome Our Robot Overlords: How To Build Trust In Test Automation",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Maciej Konkolowicz"
+              ]
+            },
+            {
+              "title": "Introduction to Python for .Net Developers",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            },
+            {
+              "title": "Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "Event Sourcing architecture, serverless and e-commerce",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Santosh Hari"
+              ]
+            },
+            {
+              "title": "Visual Studio 2022 Productivity Tips and Tricks",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Brian Jablonsky"
+              ]
+            },
+            {
+              "title": "Hack Your Editor: Building your first Visual Studio Code extension",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Matt Reibach"
+              ]
+            },
+            {
+              "title": "Goodbye Passwords, Hello Passkeys!",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Nick Hodges"
+              ]
+            },
+            {
+              "title": "I'll Get Back to You: Task, Await, and Asynchronous Methods in C#",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Jeremy Clark"
+              ]
+            },
+            {
+              "title": "Break",
+              "time": "2:30 pm → 20 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "Lessons learned: how to leverage your \"non-technical\" experience",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            },
+            {
+              "title": "Rethinking Architecture: A Look at Macroservices",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Chris Gardner"
+              ]
+            },
+            {
+              "title": "Stand Back; I'm going to try Data Science!",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Matthew-Hope Eland"
+              ]
+            },
+            {
+              "title": "Practical Guide To Go",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "Artificial Intelligence & Race: Does AI have issues with racial bias?",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Crux Conception, M. Psych"
+              ]
+            },
+            {
+              "title": "Fake it 'til you make it: A many faceted journey through impostor syndrome",
+              "time": "4:00 pm → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Alice Brosey"
+              ]
+            },
+            {
+              "title": "Feature Flags - The Art of the IF and Deployment",
+              "time": "4:00 pm → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "Unlock the power of your browser's development tools",
+              "time": "4:00 pm → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            },
+            {
+              "title": "Level Up Azure DevOps Pipelines with YAML",
+              "time": "4:00 pm → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "Mobile & Desktop Apps with Blazor!",
+              "time": "4:00 pm → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Sam Basu"
+              ]
+            },
+            {
+              "title": "Welcome Reception",
+              "time": "7:00 pm → 120 min",
+              "room": "River Rooms",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Thursday, November 10, 2022",
+          "sessions": [
+            {
+              "title": "Breakfast",
+              "time": "7:30 am → 60 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "The Future of People",
+              "time": "8:30 am → 90 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Jeff Blankenburg"
+              ]
+            },
+            {
+              "title": "Coffee Break",
+              "time": "10:00 am → 20 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "CI/CD with Github Actions",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "Adding Redis Caching to Your .NET Web API",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Jonathan \"J.\" Tower"
+              ]
+            },
+            {
+              "title": "Learning a New Language: Hands-free Coding with Caster or Talon",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Alice Brosey"
+              ]
+            },
+            {
+              "title": "AWS Cookbook",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "John Culkin",
+                "Mike Zazon"
+              ]
+            },
+            {
+              "title": "Understanding Probabilistic Data Structures with 112,092 UFO Sightings",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Guy Royse"
+              ]
+            },
+            {
+              "title": "Representing and Accessing Data That Changes Over Time",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Lydia Cupery"
+              ]
+            },
+            {
+              "title": "Authenticate your .NET MAUI app with Azure AD!",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Johnson Monohar M"
+              ]
+            },
+            {
+              "title": "Build voice-enabled apps with the Speech Services",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Veronika Kolesnikova"
+              ]
+            },
+            {
+              "title": "Building Microservice REST APIs Using Azure Functions",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Chad Green"
+              ]
+            },
+            {
+              "title": "Having a Whale Of a Good Time With Docker",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Cameron Presley"
+              ]
+            },
+            {
+              "title": "Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "Is Die Hard a Christmas Movie? Let's ask Azure!",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Matthew-Hope Eland"
+              ]
+            },
+            {
+              "title": "Modern Authentication and Authorization with OIDC, OAuth2, and Resource-based Permissions",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Eric Boyd"
+              ]
+            },
+            {
+              "title": "Scaling WordPress with Next.js",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Colby Fayock"
+              ]
+            },
+            {
+              "title": "Pixel-Perfect Multi-Platform Applications with C# and WinUI",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Steve Bilogan"
+              ]
+            },
+            {
+              "title": "Break",
+              "time": "2:30 pm → 20 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "Getting up to speed: onboarding strategies for successful teams",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            },
+            {
+              "title": "Ch-ch-ch-changes: Tracing Changes in Azure Cosmos DB",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Chad Green"
+              ]
+            },
+            {
+              "title": "Saving Lives with SignalR and .NET",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": "From Repo to Cloud - GitHub and your Azure journey",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Esteban Garcia"
+              ]
+            },
+            {
+              "title": "Understanding Alexa",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Jeff Blankenburg"
+              ]
+            },
+            {
+              "title": "VSCode for C# Developers",
+              "time": "4:00 pm → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Tim Corey"
+              ]
+            },
+            {
+              "title": "A primer on NoSQL databases for developers",
+              "time": "4:00 pm → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Santosh Hari"
+              ]
+            },
+            {
+              "title": "What does Recomposition mean to your app?",
+              "time": "4:00 pm → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Aida Issayeva"
+              ]
+            },
+            {
+              "title": "An Introduction to Terraform",
+              "time": "4:00 pm → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Jason Farrell"
+              ]
+            },
+            {
+              "title": "Is there ML.NET in MAUI?",
+              "time": "4:00 pm → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Veronika Kolesnikova"
+              ]
+            },
+            {
+              "title": "Game Night",
+              "time": "7:00 pm → 120 min",
+              "room": "River Rooms",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Friday, November 11, 2022",
+          "sessions": [
+            {
+              "title": "Breakfast",
+              "time": "8:00 am → 60 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "Learning Functional Programming Through Construction: First Principles",
+              "time": "9:00 am → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Cameron Presley"
+              ]
+            },
+            {
+              "title": "How to Make Git Your Best Friend",
+              "time": "9:00 am → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Alice Brosey"
+              ]
+            },
+            {
+              "title": "Kill All Mutants! (Intro to Mutation Testing)",
+              "time": "9:00 am → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Dave Aronson"
+              ]
+            },
+            {
+              "title": "Why Developers should love PowerShell",
+              "time": "9:00 am → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Kurt Kroeker"
+              ]
+            },
+            {
+              "title": "Architecting and Developing Microservices Apps",
+              "time": "9:00 am → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Eric Boyd"
+              ]
+            },
+            {
+              "title": "Take a Break! Martial Arts / Board Breaking",
+              "time": "9:00 am → 60 min",
+              "room": "Africa 30",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            },
+            {
+              "title": "Coffee Break",
+              "time": "10:00 am → 20 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "VS Code All the Things!!!",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "Signals, Signals, Everywhere: Tracking Aircraft with Redis & Software-Defined Radio",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Guy Royse"
+              ]
+            },
+            {
+              "title": "Goodbye Passwords, Hello Passkeys (Repeat)",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Nick Hodges"
+              ]
+            },
+            {
+              "title": "Everything New In C# 11",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "Security as Code: A DevSecOps Approach",
+              "time": "10:20 am → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Nancy Gariché"
+              ]
+            },
+            {
+              "title": "Lutron Smart Home Devices",
+              "time": "10:20 am → 60 min",
+              "room": "Africa 30",
+              "speakers": [
+                "Anna Bateman"
+              ]
+            },
+            {
+              "title": "Building a Static Web App With Blazor and Azure",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Brian Jablonsky"
+              ]
+            },
+            {
+              "title": "Intro to Progressive Web Apps",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Chris Lorenzo"
+              ]
+            },
+            {
+              "title": "Demystifying DevContainers and Codespaces",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Ken Muse"
+              ]
+            },
+            {
+              "title": "Get Func-y: Understanding Delegates in C#",
+              "time": "11:30 am → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Jeremy Clark"
+              ]
+            },
+            {
+              "title": "Machine Learning with Teachable Machine",
+              "time": "11:30 am → 60 min",
+              "room": "Africa 30",
+              "speakers": [
+                "Anna Bateman"
+              ]
+            },
+            {
+              "title": "Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "Introduction to Game Design",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Chris Gardner"
+              ]
+            },
+            {
+              "title": "Practical tips to elevate your UX and accessibility",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Jessica Engström"
+              ]
+            },
+            {
+              "title": "Azure Without the Portal",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "Cosmos DB For SQL Server Developers",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Ken Muse"
+              ]
+            },
+            {
+              "title": "An Introduction to Kubernetes",
+              "time": "1:30 pm → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Jason Farrell"
+              ]
+            },
+            {
+              "title": "Wild Learning - Nature Games",
+              "time": "1:30 pm → 60 min",
+              "room": "Africa 30",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            },
+            {
+              "title": "Break",
+              "time": "2:30 pm → 20 min",
+              "room": "Africa 30",
+              "speakers": []
+            },
+            {
+              "title": "Developer-First Security: GitHub security features",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 7",
+              "speakers": [
+                "Esteban Garcia"
+              ]
+            },
+            {
+              "title": "Start Using Blazor Now In Your Existing ASP.NET Core Web App",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 8",
+              "speakers": [
+                "Brian Jablonsky"
+              ]
+            },
+            {
+              "title": "How to Mock objects and influence unit tests",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 9",
+              "speakers": [
+                "Duane Newman"
+              ]
+            },
+            {
+              "title": "Understanding Azure FrontDoor",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 10",
+              "speakers": [
+                "Ken Muse"
+              ]
+            },
+            {
+              "title": "Performance Optimizations for Progressive Web Apps",
+              "time": "2:50 pm → 60 min",
+              "room": "Kilimanjaro 2",
+              "speakers": [
+                "Chris Lorenzo"
+              ]
+            },
+            {
+              "title": "K'Nex Engineering Challenge",
+              "time": "2:50 pm → 60 min",
+              "room": "Africa 30",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2023",
+      "source": "https://sessionize.com/api/v2/1ad6tk7r/view/GridSmart?under=True",
+      "wayback": "https://web.archive.org/web/20230929232415/https://techbash.com/sessions",
+      "days": [
+        {
+          "date": "Tuesday, November 7, 2023",
+          "sessions": [
+            {
+              "title": "Breakfast",
+              "time": "8:00 am → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "Progressive Web App Workshop",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Sagewood",
+              "speakers": [
+                "Chris Lorenzo",
+                "John Riviello"
+              ]
+            },
+            {
+              "title": "Azure MLOps Workshop",
+              "time": "9:00 am - 12:30 pm",
+              "room": "Rosewood",
+              "speakers": [
+                "Carey Payette"
+              ]
+            },
+            {
+              "title": "Establishing Good TDD Habits",
+              "time": "9:00 am - 12:30 pm",
+              "room": "Ironwood",
+              "speakers": [
+                "Brendan Enrick",
+                "Sarah Dutkiewicz"
+              ]
+            },
+            {
+              "title": "CI/CD with Github Actions",
+              "time": "9:00 am - 12:30 pm",
+              "room": "Aloeswood",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "Design and Develop a Serverless Event-Driven Microservice-Based Solution",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Salons EF",
+              "speakers": [
+                "Chad Green"
+              ]
+            },
+            {
+              "title": "Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "Building beautiful, performant, single-codebase Web, Mobile, and Desktop apps with .NET",
+              "time": "1:30 pm - 5:00 pm",
+              "room": "Rosewood",
+              "speakers": [
+                "Steve Bilogan",
+                "Andres Pineda"
+              ]
+            },
+            {
+              "title": "Mastering TDD in Legacy Code",
+              "time": "1:30 pm - 5:00 pm",
+              "room": "Ironwood",
+              "speakers": [
+                "Brendan Enrick",
+                "Sarah Dutkiewicz"
+              ]
+            },
+            {
+              "title": "Securely developing Infrastructure as Code",
+              "time": "1:30 pm - 5:00 pm",
+              "room": "Aloeswood",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "Wednesday, November 8, 2023",
+          "sessions": [
+            {
+              "title": "Breakfast",
+              "time": "7:30 am → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "Charting your course",
+              "time": "8:30 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Kathleen Dollard"
+              ]
+            },
+            {
+              "title": "Achieving Continuous High Performance with Query Store in SQL Server",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Chris Houdeshell"
+              ]
+            },
+            {
+              "title": "Scaling Security: What Shifting Left Was Supposed To Mean",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Dwayne McDaniel"
+              ]
+            },
+            {
+              "title": "Level Up Azure DevOps Pipelines with YAML",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "Welcoming JavaScript to .NET MAUI 🏝",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Sam Basu"
+              ]
+            },
+            {
+              "title": "Dev Containers in VS Code",
+              "time": "10:20 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "Getting Good at Code Reviews",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Rhia Dixon"
+              ]
+            },
+            {
+              "title": "Do you know where your secrets are? Exploring the problem of secret sprawl and secret management",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Dwayne McDaniel"
+              ]
+            },
+            {
+              "title": "Build Your Own Personal GPT",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Marc Brosey"
+              ]
+            },
+            {
+              "title": "Dependable DevOps: Reaching Real Production Goals",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Bob Walker"
+              ]
+            },
+            {
+              "title": "Annihilating Workloads with Azure Functions",
+              "time": "11:30 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": "Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "Introduction to Azure Infrastructure as Code",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Carey Payette"
+              ]
+            },
+            {
+              "title": "Using Azure Key Vault to Protect Your Application Secrets",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Joseph Guadagno"
+              ]
+            },
+            {
+              "title": "Unleashing the Potential: Harnessing the Advantages of ADHD and Autism Traits",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Gaines Kergosien"
+              ]
+            },
+            {
+              "title": "Technical Debt Is Not Free",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Chad Green"
+              ]
+            },
+            {
+              "title": "Introduction to Python for .Net Developers",
+              "time": "1:30 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            },
+            {
+              "title": "AI for Enterprise Scenarios and Environments using Azure Cognitive Services Containers",
+              "time": "2:35 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Santosh Hari"
+              ]
+            },
+            {
+              "title": "The Decision Buy-In Algorithm",
+              "time": "2:35 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "John Riviello"
+              ]
+            },
+            {
+              "title": "From Legacy Monolith to Microservices via Event Storming",
+              "time": "2:35 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Sarah Dutkiewicz"
+              ]
+            },
+            {
+              "title": "My Rubber Duck is a Large Language Model",
+              "time": "2:35 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Chris Houdeshell"
+              ]
+            },
+            {
+              "title": "Codex: The Impact of English on Programming Languages",
+              "time": "2:35 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Guy Royse"
+              ]
+            },
+            {
+              "title": "Afternoon snack",
+              "time": "3:35 pm → 25 min",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "We All Belong in Tech",
+              "time": "4:00 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Heather Floyd"
+              ]
+            },
+            {
+              "title": "Desktop Apps Your Way!",
+              "time": "4:00 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Sam Basu"
+              ]
+            },
+            {
+              "title": "Multi-Tenancy Architecture Lessons Learned",
+              "time": "4:00 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Bob Walker"
+              ]
+            },
+            {
+              "title": "Beyond MVVM: Using MVUX to Feed your application data",
+              "time": "4:00 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Andres Pineda"
+              ]
+            },
+            {
+              "title": "Communication is Hard. Make it better with Azure Communication Services.",
+              "time": "4:00 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Joseph Guadagno"
+              ]
+            },
+            {
+              "title": "Welcome Reception",
+              "time": "7:00 pm → 120 min",
+              "room": "River Rooms",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Thursday, November 9, 2023",
+          "sessions": [
+            {
+              "title": "Breakfast",
+              "time": "7:30 am → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "Building and scaling cloud-native intelligent applications on Azure",
+              "time": "8:30 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Paul Yuknewicz",
+                "Scott Hunter"
+              ]
+            },
+            {
+              "title": "Intro to Progressive Web Apps",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Chris Lorenzo"
+              ]
+            },
+            {
+              "title": ".NET Apps Everywhere, at 5x the speed",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Steve Bilogan"
+              ]
+            },
+            {
+              "title": "Building a Slack Chatbot with Azure Functions",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Gaines Kergosien"
+              ]
+            },
+            {
+              "title": "From Zero to Hero: Building and Shipping Your First JavaScript Library",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Mike Hartington"
+              ]
+            },
+            {
+              "title": "The How and Why of DevOps",
+              "time": "10:20 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Jason Farrell"
+              ]
+            },
+            {
+              "title": "Improving Your Validation Game with Fluent Validation for .NET",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jonathan \"J.\" Tower"
+              ]
+            },
+            {
+              "title": "Data Privacy in Software Development",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Jana Sloane"
+              ]
+            },
+            {
+              "title": "Dev Containers. What are they and why do you need them?",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Joseph Guadagno"
+              ]
+            },
+            {
+              "title": "The Automation Firehose: Be Strategic and Tactical",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Thomas Haver"
+              ]
+            },
+            {
+              "title": "Beyond Quickstarts: Enterprise Challenges and Solutions for Azure Serverless",
+              "time": "11:30 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Santosh Hari"
+              ]
+            },
+            {
+              "title": "Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "C# Performance Tuning",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "The Rise and Benefits of Robotic Process Automation",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Thomas Haver"
+              ]
+            },
+            {
+              "title": "Your Laptop is a Terrible Dev Machine and VDIs are Worse",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Richard Goforth"
+              ]
+            },
+            {
+              "title": "Security Does Not Need To Be Fun: Ignoring OWASP To Have A Terrible Time",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Dwayne McDaniel"
+              ]
+            },
+            {
+              "title": "SolidJS: The Universal Renderer",
+              "time": "1:30 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Chris Lorenzo"
+              ]
+            },
+            {
+              "title": "Tactics for Building Background Services in .NET",
+              "time": "2:35 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": "A Newcomer's Introduction to Dynamics 365, Dataverse, and Microsoft Power Platform",
+              "time": "2:35 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Alice Brosey"
+              ]
+            },
+            {
+              "title": "Teaching is learning: the practical value of conference speaking",
+              "time": "2:35 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            },
+            {
+              "title": "Time Travelling Data: SQL Server Temporal Tables",
+              "time": "2:35 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Chad Green"
+              ]
+            },
+            {
+              "title": "Memory First: An Introduction to Redis",
+              "time": "2:35 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Guy Royse"
+              ]
+            },
+            {
+              "title": "Afternoon snack",
+              "time": "3:35 pm → 25 min",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "The Science of Testing",
+              "time": "4:00 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Thomas Haver"
+              ]
+            },
+            {
+              "title": "Confidence on the Web: How we improved quality and cadence through browser test automation",
+              "time": "4:00 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Zac O'Donnell"
+              ]
+            },
+            {
+              "title": "Accessibility Testing 101",
+              "time": "4:00 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Erissa Duvall"
+              ]
+            },
+            {
+              "title": "(Probably) Not a Cult: Open Source Communities that You Never Want to Leave",
+              "time": "4:00 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Allen Smith"
+              ]
+            },
+            {
+              "title": "Building, Testing, and Releasing: The Importance of Continuous Delivery",
+              "time": "4:00 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Bob Walker"
+              ]
+            },
+            {
+              "title": "Game Night",
+              "time": "7:00 pm - 11:00 pm",
+              "room": "River Rooms",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Friday, November 10, 2023",
+          "sessions": [
+            {
+              "title": "Breakfast",
+              "time": "8:00 am → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "Visual Studio Secrets Uncovered",
+              "time": "9:10 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Mads Kristensen"
+              ]
+            },
+            {
+              "title": "[FAMILY DAY] Collaborate on your LEGO(R) vision",
+              "time": "9:10 am → 60 min",
+              "room": "River Rooms",
+              "speakers": [
+                "Thomas Haver"
+              ]
+            },
+            {
+              "title": "Hands on with Jest",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Chris Lorenzo"
+              ]
+            },
+            {
+              "title": "Everything New In C# 12",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "One app, multiple platforms: How Cross Platform Actually Works",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Mike Hartington"
+              ]
+            },
+            {
+              "title": "Braving it Without Bulldozing it: Assertive communication for a win-win result",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Jessica Katz"
+              ]
+            },
+            {
+              "title": "[FAMILY DAY] Fighting Robots: Hands-on STEM principles",
+              "time": "10:20 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Zac O'Donnell"
+              ]
+            },
+            {
+              "title": "Dotnet CLI or: How I Learned to Stop Worrying and Love the Command Line",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jonathan \"J.\" Tower"
+              ]
+            },
+            {
+              "title": "“Up and to the right” is lying to you: how your metrics are holding you back",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            },
+            {
+              "title": "Introduction to Accessibility",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Erissa Duvall"
+              ]
+            },
+            {
+              "title": "Event Driven Apps @ Extreme Scale using Azure Functions",
+              "time": "11:30 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Paul Yuknewicz"
+              ]
+            },
+            {
+              "title": "[FAMILY DAY] Reptile Show",
+              "time": "11:30 am → 60 min",
+              "room": "River Rooms",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            },
+            {
+              "title": "Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "VS Code All the Things!!!",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "Unlock the power of your browser's development tools",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            },
+            {
+              "title": "Authenticate Your Next.JS App with Auth0",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Ceora Ford"
+              ]
+            },
+            {
+              "title": "Finding Bigfoot with Redis + RediSearch",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Guy Royse"
+              ]
+            },
+            {
+              "title": "[FAMILY DAY] Raindrops Journey and Other Activities",
+              "time": "1:30 pm → 60 min",
+              "room": "River Rooms",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            },
+            {
+              "title": "Afternoon snack",
+              "time": "2:30 pm → 25 min",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "AI Dev Tools don't Understand Us (and that's ok)",
+              "time": "2:55 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Richard Goforth"
+              ]
+            },
+            {
+              "title": "What's that smell? Monitoring air quality with Python, Raspberry Pi, and Redis",
+              "time": "2:55 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Justin Castilla"
+              ]
+            },
+            {
+              "title": "Presentation Roulette",
+              "time": "2:55 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            },
+            {
+              "title": "Learn, Share, and Grow: How to Become a Microsoft Learn Contributor",
+              "time": "2:55 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Alvin Ashcraft"
+              ]
+            },
+            {
+              "title": "The best secrets are the ones we keep to ourselves",
+              "time": "2:55 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Linda Ikechukwu"
+              ]
+            },
+            {
+              "title": "[FAMILY DAY] Let’s Play A Game! Computer Hacking and Capture the Flag",
+              "time": "2:55 pm → 60 min",
+              "room": "River Rooms",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2024",
+      "source": "https://sessionize.com/api/v2/2nmno49p/view/GridSmart?under=True",
+      "wayback": "https://web.archive.org/web/20241005225947/https://techbash.com/schedule",
+      "days": [
+        {
+          "date": "Tuesday, September 24, 2024",
+          "sessions": [
+            {
+              "title": "Breakfast Tue",
+              "time": "8:00 am → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "Accessibility Testing with Screen Readers & More Workshop",
+              "time": "9:00 am - 12:30 pm",
+              "room": "Sagewood",
+              "speakers": [
+                "Erissa Duvall"
+              ]
+            },
+            {
+              "title": "Build Your First Application with Blazor",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Ironwood",
+              "speakers": [
+                "Jeffrey T. Fritz"
+              ]
+            },
+            {
+              "title": "Asynchronous and Parallel Programming in C# [Workshop]",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Aloeswood",
+              "speakers": [
+                "Jeremy Clark"
+              ]
+            },
+            {
+              "title": "Lunch Tues",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "Public speaking and presentation workshop",
+              "time": "1:30 pm - 5:00 pm",
+              "room": "Sagewood",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "Wednesday, September 25, 2024",
+          "sessions": [
+            {
+              "title": "Breakfast Wed",
+              "time": "7:30 am → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "Confusion is the Sweat of Learning",
+              "time": "8:30 am → 90 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Brandon Minnick"
+              ]
+            },
+            {
+              "title": "Visit the TechBash Sponsors",
+              "time": "10:00 am - 5:00 pm",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "Going Native: Lessons learned as a newcomer to mobile development",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Ashley Stove"
+              ]
+            },
+            {
+              "title": "Writing Testable Code",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Bob Fornal"
+              ]
+            },
+            {
+              "title": "Machine learning belongs in a museum!",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Samuel Gomez"
+              ]
+            },
+            {
+              "title": "A Developer’s Guide to Kubernetes Safety",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Gene Gotimer"
+              ]
+            },
+            {
+              "title": "Beyond Hello World: Getting Deeper into Azure Functions",
+              "time": "10:20 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Chad Green"
+              ]
+            },
+            {
+              "title": "Unlock the power of your browser's development tools",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            },
+            {
+              "title": "Fine-tuning Azure OpenAI models",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Carey Payette"
+              ]
+            },
+            {
+              "title": "Automated information extraction with Azure AI Document Intelligence",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Samuel Gomez"
+              ]
+            },
+            {
+              "title": "3... 2... 1... WE HAVE CONTACT!",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Aubrey Wade"
+              ]
+            },
+            {
+              "title": "Catching Up With C# Interfaces: What You Know May Be Wrong",
+              "time": "11:30 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Jeremy Clark"
+              ]
+            },
+            {
+              "title": "Lunch Wed",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "Aspiring to Connect: Using Aspire to Orchestrate Connected Applications",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Shawn Wildermuth"
+              ]
+            },
+            {
+              "title": "Build awesome console applications in .NET using Spectre.Console",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Michael Eaton"
+              ]
+            },
+            {
+              "title": "Accessibility Testing with Screen Readers & More",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Erissa Duvall"
+              ]
+            },
+            {
+              "title": "Unveiling the power of message queues",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Lovisa Johansson"
+              ]
+            },
+            {
+              "title": "Introduction to Python for .Net Developers",
+              "time": "1:30 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            },
+            {
+              "title": "AI for developers: Making your application smarter with Azure AI Services.",
+              "time": "2:35 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Samuel Gomez"
+              ]
+            },
+            {
+              "title": "Streamlining Deployments: Lessons from Building a DevOps Paved Path for 150+ Developers",
+              "time": "2:35 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Bob Walker"
+              ]
+            },
+            {
+              "title": "Welcome to Management: Pragmatic Advice for New and Aspiring Leaders",
+              "time": "2:35 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Jim Vomero"
+              ]
+            },
+            {
+              "title": "Getting Started with Retrieval Augmented Generation (RAG)",
+              "time": "2:35 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Jason Haley"
+              ]
+            },
+            {
+              "title": "Beyond the Basics - Building Reusable Code with Blazor",
+              "time": "2:35 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Jeffrey T. Fritz"
+              ]
+            },
+            {
+              "title": "Meet the sponsors",
+              "time": "3:35 pm → 25 min",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "Design Patterns are Not Dead",
+              "time": "4:00 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Richard Goforth"
+              ]
+            },
+            {
+              "title": "Figma meets .NET developers",
+              "time": "4:00 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Steve Bilogan"
+              ]
+            },
+            {
+              "title": "Introduction to Azure Infrastructure as Code",
+              "time": "4:00 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Carey Payette"
+              ]
+            },
+            {
+              "title": "Gauntlet: 30 Rapid Fire Tips and Tricks for .NET and C# Developers",
+              "time": "4:00 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": "Let’s Aspireify a Real World App!",
+              "time": "4:00 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Jeffrey T. Fritz"
+              ]
+            },
+            {
+              "title": "Welcome Reception",
+              "time": "7:00 pm → 120 min",
+              "room": "River Rooms",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Thursday, September 26, 2024",
+          "sessions": [
+            {
+              "title": "Breakfast Thu",
+              "time": "7:30 am → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "It's not your dad's .NET anymore",
+              "time": "8:30 am → 90 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Maddy Montaquila"
+              ]
+            },
+            {
+              "title": "Visit the TechBash Sponsors",
+              "time": "10:00 am - 5:00 pm",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "Effortlessly Integrating TypeScript into Your JavaScript Projects",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jess Chadwick"
+              ]
+            },
+            {
+              "title": "Fighting Robot Event Scheduling with Firebase, Angular, and Netlify",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Zac O'Donnell"
+              ]
+            },
+            {
+              "title": "Notebooks in VS Code",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "Become a logging hero!",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Stephen Cleary"
+              ]
+            },
+            {
+              "title": "Better Parallel Code with C# Channels",
+              "time": "10:20 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Jeremy Clark"
+              ]
+            },
+            {
+              "title": "Lock It Down: Using Azure Entra ID for .NET APIs and SPAs",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Shawn Wildermuth"
+              ]
+            },
+            {
+              "title": "Technical Debt Is Not Free",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Chad Green"
+              ]
+            },
+            {
+              "title": "Coming Soon To C#",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "Hybrid Web and Desktop apps with .NET MAUI and Blazor",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Maddy Montaquila"
+              ]
+            },
+            {
+              "title": "Zero to Community Hero - Get Started with Live Video on Twitch",
+              "time": "11:30 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Jeffrey T. Fritz"
+              ]
+            },
+            {
+              "title": "Lunch Thu",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "Returning to Tech... Twice",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Ashley Stove"
+              ]
+            },
+            {
+              "title": "How Firebase allows me to run a software company at the age of 18",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Tim Kumpat"
+              ]
+            },
+            {
+              "title": "Tactics for Building Background Services in .NET",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": "Wrapping JavaScript APIs for Use in Asp.NET Blazor",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Tim Purdum"
+              ]
+            },
+            {
+              "title": "CI/CD with Github Actions",
+              "time": "1:30 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "First-time leadership mishaps – and how to avoid them",
+              "time": "2:35 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            },
+            {
+              "title": "My Rubber Duck is a Large Language Model",
+              "time": "2:35 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Chris Houdeshell"
+              ]
+            },
+            {
+              "title": "The 3 legged stool, it's not just for analogies",
+              "time": "2:35 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Aubrey Wade"
+              ]
+            },
+            {
+              "title": "Castle Defense 101 (aka Threat Modeling)",
+              "time": "2:35 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Gene Gotimer"
+              ]
+            },
+            {
+              "title": "Demystify cloud-native development with .NET Aspire",
+              "time": "2:35 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Maddy Montaquila"
+              ]
+            },
+            {
+              "title": "Afternoon snack",
+              "time": "3:35 pm → 25 min",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "What is this DevEx and Platform Engineering I keep hearing about?",
+              "time": "4:00 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Bob Walker"
+              ]
+            },
+            {
+              "title": "Leveraging .NET Expertise for AI with Semantic Kernel",
+              "time": "4:00 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Andreas Wänqvist"
+              ]
+            },
+            {
+              "title": "10 ways to be a better (technical) interviewer",
+              "time": "4:00 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Michael Eaton"
+              ]
+            },
+            {
+              "title": "What to Avoid When Writing Unit Tests",
+              "time": "4:00 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Bob Fornal"
+              ]
+            },
+            {
+              "title": "C# Code Analyzers",
+              "time": "4:00 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "Techbash Game Night",
+              "time": "7:00 pm - 10:55 pm",
+              "room": "River Rooms",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Friday, September 27, 2024",
+          "sessions": [
+            {
+              "title": "Breakfast Fri",
+              "time": "8:00 am → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "[FAMILY DAY] Fighting Robots: Hands-on STEM principles",
+              "time": "9:00 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Zac O'Donnell"
+              ]
+            },
+            {
+              "title": "Interactive Map Applications with Blazor and ArcGIS",
+              "time": "9:00 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Tim Purdum"
+              ]
+            },
+            {
+              "title": "What is the Azure Dev CLI (AZD) and How Can You Use It?",
+              "time": "9:00 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Jason Haley"
+              ]
+            },
+            {
+              "title": "You are Measuring Productivity Wrong",
+              "time": "9:00 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Richard Goforth"
+              ]
+            },
+            {
+              "title": "Family Day - Open Play",
+              "time": "9:00 am - 12:30 pm",
+              "room": "Salon B",
+              "speakers": []
+            },
+            {
+              "title": "[FAMILY DAY] Secret Agent Academy",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jim Vomero"
+              ]
+            },
+            {
+              "title": "The Future of AI with GitHub - Richard Goforth",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": []
+            },
+            {
+              "title": ".NET in a Box: Containerizing .NET Applications",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "How to Rock Your Frontend Apps with 10 Awesome CSS Features!",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Andreas Wänqvist"
+              ]
+            },
+            {
+              "title": "Introduction to Serverless with AWS Lambda in C#",
+              "time": "10:20 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Brandon Minnick"
+              ]
+            },
+            {
+              "title": "[FAMILY DAY] K'Nex Engineering Challenge",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Joe Kuemerle"
+              ]
+            },
+            {
+              "title": "VS Code All the Things!!!",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "The Vue.js Power Hour: Building a Dynamic Frontend in < 60 Minutes",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Tori Brenneison"
+              ]
+            },
+            {
+              "title": "Avoiding common pitfalls with async/await",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Stephen Cleary"
+              ]
+            },
+            {
+              "title": "Getting Started with React",
+              "time": "11:30 am → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Jess Chadwick"
+              ]
+            },
+            {
+              "title": "Lunch Fri",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons CD",
+              "speakers": []
+            },
+            {
+              "title": "The 5 Stages of Being Laid Off",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Rae Krantz"
+              ]
+            },
+            {
+              "title": "Asynchronous JavaScript (Part 1): Livin' On A Prayer",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Bob Fornal"
+              ]
+            },
+            {
+              "title": "How to make integration testing work for you instead of against you",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Zac O'Donnell"
+              ]
+            },
+            {
+              "title": "Practical CS: Demystifying Memory Management",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Jim Vomero"
+              ]
+            },
+            {
+              "title": "Creating Mobile Apps with .NET MAUI for iOS, Android, Windows and Mac",
+              "time": "1:30 pm → 60 min",
+              "room": "Salons EF",
+              "speakers": [
+                "Brandon Minnick"
+              ]
+            },
+            {
+              "title": "Campfire to Conference Room: All I Need To Know About Leadership I Learned From the Girl/Boy Scouts",
+              "time": "2:35 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Tori Brenneison"
+              ]
+            },
+            {
+              "title": "Building a modern, native application for Windows: Which UI framework should you choose?",
+              "time": "2:35 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Alvin Ashcraft"
+              ]
+            },
+            {
+              "title": "Unleashing the Power of the AI Wizards: Retrieval-Augmented Generation Spells",
+              "time": "2:35 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Chris Houdeshell"
+              ]
+            },
+            {
+              "title": "Get Promoted",
+              "time": "2:35 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2025",
+      "source": "https://sessionize.com/api/v2/ypnbicdv/view/GridSmart?under=True",
+      "wayback": "https://web.archive.org/web/20251006083649/https://techbash.com/schedule",
+      "days": [
+        {
+          "date": "Tuesday, November 4, 2025",
+          "sessions": [
+            {
+              "title": "Breakfast Tue",
+              "time": "8:00 am → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "Real World CI/CD with GitHub Actions: Beyond Basics",
+              "time": "9:00 am - 12:30 pm",
+              "room": "Sagewood",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "Contain Your Enthusiam - A Full Day with Containers and Kubernetes",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Rosewood",
+              "speakers": [
+                "Jason van Brackel"
+              ]
+            },
+            {
+              "title": "PostgreSQL Introduction for the SQL Server Developer or DBA",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Ironwood",
+              "speakers": [
+                "Ryan Booz"
+              ]
+            },
+            {
+              "title": "Off The Shelf AI",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Aloeswood",
+              "speakers": [
+                "Jordan Thayer"
+              ]
+            },
+            {
+              "title": "Dependency Injection in C#",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Salons E/F",
+              "speakers": [
+                "Jeremy Clark"
+              ]
+            },
+            {
+              "title": "Lunch Tue",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "Level Up Azure DevOps Pipelines with YAML",
+              "time": "1:30 pm - 5:00 pm",
+              "room": "Sagewood",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "Break Tue",
+              "time": "3:35 pm → 25 min",
+              "room": "Salons C/D",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Wednesday, November 5, 2025",
+          "sessions": [
+            {
+              "title": "Breakfast Wed",
+              "time": "7:30 am → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "State of the .NET Foundation and .NET Open Source",
+              "time": "8:30 am → 90 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": "Visit the TechBash sponsors",
+              "time": "10:00 am - 5:00 pm",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "Introduction to Kubernetes for Developers",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jason van Brackel"
+              ]
+            },
+            {
+              "title": "Why We Don’t Need More Women in Tech",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Tori Brenneison"
+              ]
+            },
+            {
+              "title": "Mastering Cloud Infrastructure Across AWS, Azure, and Google Cloud",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Kellyn Gorman"
+              ]
+            },
+            {
+              "title": "Mastering the Soft Side of your Technical Role: Giving and Receiving Feedback",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Kristen B. Hubler"
+              ]
+            },
+            {
+              "title": "Building Confident Application Systems with .NET Aspire: From Dev to Deployment",
+              "time": "10:20 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Jeffrey T. Fritz"
+              ]
+            },
+            {
+              "title": "Mobile IoT with .NET Maui: Bluetooth, NFC, and Beyond",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jared Rhodes"
+              ]
+            },
+            {
+              "title": "A Look Inside Observables",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Bob Fornal"
+              ]
+            },
+            {
+              "title": "Blazor Authentication? Hold My Beer!",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Roland Guijt"
+              ]
+            },
+            {
+              "title": "Mastering the Soft Side of your Technical Role: Mastering Meetings",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Kristen B. Hubler"
+              ]
+            },
+            {
+              "title": "I'll Get Back to You: Task, Await, and Asynchronous Methods in C#",
+              "time": "11:30 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Jeremy Clark"
+              ]
+            },
+            {
+              "title": "Lunch Wed",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "Building with Open Source AI: A Crash Course",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Legare Kerrison",
+                "Cedric Clyburn"
+              ]
+            },
+            {
+              "title": "Blazor for JavaScript Developers",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Tim Purdum"
+              ]
+            },
+            {
+              "title": "Fuzzy Wuzzy Was a Search: Semantic Search in .NET",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Jonathan \"J.\" Tower"
+              ]
+            },
+            {
+              "title": "Dumb Mistakes I've Made with Relational Databases as a Developer",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": ".NET AI Architecture and DevOps",
+              "time": "1:30 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Jeffrey Palermo"
+              ]
+            },
+            {
+              "title": "Unleashing the Speed and Versatility of SolidJS",
+              "time": "2:35 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Chris Lorenzo"
+              ]
+            },
+            {
+              "title": "The 3 legged stool: A Powerful Tool for Agile Success",
+              "time": "2:35 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Aubrey Wade"
+              ]
+            },
+            {
+              "title": "Optimizing CI/CD for Hybrid and Cloud Environments with DevOps and AI",
+              "time": "2:35 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Kellyn Gorman"
+              ]
+            },
+            {
+              "title": "Level Up Your Security: OpenID Connect/OAuth Update",
+              "time": "2:35 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Roland Guijt"
+              ]
+            },
+            {
+              "title": "Design & Develop True Cross-Platform .NET Apps with Uno Platform 💞",
+              "time": "2:35 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Sam Basu"
+              ]
+            },
+            {
+              "title": "Break Wed",
+              "time": "3:35 pm → 25 min",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "The Foundation of Trust: Architecting Secure and Explainable AI Use Cases",
+              "time": "4:00 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Rachel Beard"
+              ]
+            },
+            {
+              "title": "The How and Why of DevOps",
+              "time": "4:00 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Jason Farrell"
+              ]
+            },
+            {
+              "title": "Learning to Lead as an Individual Contributor",
+              "time": "4:00 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Fatima Taj"
+              ]
+            },
+            {
+              "title": "State Management in Blazor",
+              "time": "4:00 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Tim Purdum"
+              ]
+            },
+            {
+              "title": "Oops, I Leaked It Again: API Security Mistakes Fixed",
+              "time": "4:00 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Jonathan \"J.\" Tower"
+              ]
+            },
+            {
+              "title": "Party with Palermo (Welcome Reception) hosted by Clear Measure",
+              "time": "7:00 pm → 120 min",
+              "room": "River Rooms",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Thursday, November 6, 2025",
+          "sessions": [
+            {
+              "title": "Breakfast Thu",
+              "time": "7:30 am → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "Eat your vegetables: prioritizing the health of your engineering team",
+              "time": "8:30 am → 90 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            },
+            {
+              "title": "Visit the TechBash sponsors",
+              "time": "10:00 am - 5:00 pm",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "Introduction to Python for .Net Developers",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            },
+            {
+              "title": "PostgreSQL for the SQL Server DBA",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Ryan Booz"
+              ]
+            },
+            {
+              "title": "Contextual AI for Developer Productivity 🤖🚀",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Sam Basu"
+              ]
+            },
+            {
+              "title": "From Concert to Code: The IoT + Hardware Behind Taylor Swift's Dazzling 70K Fan Displays!",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Mandy Meindersma"
+              ]
+            },
+            {
+              "title": "The Well-Architected Architect - Building Secure, Reliable, Cost-efficient Solutions on Azure",
+              "time": "10:20 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "Teaching Skills For Technical Experts",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Tori Brenneison"
+              ]
+            },
+            {
+              "title": "Transforming Data with the Power of PostgreSQL and SQL",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Ryan Booz"
+              ]
+            },
+            {
+              "title": "Building Better Teams: The Power of Communication, Conflict Resolution, and Emotional Health",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Hannah Lorenzo"
+              ]
+            },
+            {
+              "title": "Building and Automating CI/CD Workflows with Azure DevOps Pipelines",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Samuel Gomez"
+              ]
+            },
+            {
+              "title": "Securing and Monitoring Generative AI Architecture",
+              "time": "11:30 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Rich Ross"
+              ]
+            },
+            {
+              "title": "Lunch Thu",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "What's Your Number? - Individuals - How to use your Enneagram type to your advantage",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Aubrey Wade"
+              ]
+            },
+            {
+              "title": "CSI Software Development: Use blameless post-mortems for learning and growth",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Santosh Hari"
+              ]
+            },
+            {
+              "title": "Resilient by Design",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "Gherkin: Friend or Foe? Re-Evaluating Its Role in Modern Development",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Bob Fornal"
+              ]
+            },
+            {
+              "title": "Code is for Humans",
+              "time": "1:30 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Jeremy Clark"
+              ]
+            },
+            {
+              "title": "Mastering the Soft Side of Your Technical Role: From SME to Manager",
+              "time": "2:35 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Kristen B. Hubler"
+              ]
+            },
+            {
+              "title": "Everything You Need to Know About Running LLMs Locally",
+              "time": "2:35 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Legare Kerrison",
+                "Cedric Clyburn"
+              ]
+            },
+            {
+              "title": "Home Labbing on a Time Budget",
+              "time": "2:35 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Andrew Potozniak"
+              ]
+            },
+            {
+              "title": "The Ethical Software Developer's Guide for Workplace Politics",
+              "time": "2:35 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Santosh Hari"
+              ]
+            },
+            {
+              "title": "Build Hybrid Apps with .NET 🚀",
+              "time": "2:35 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Sam Basu"
+              ]
+            },
+            {
+              "title": "Break Thu",
+              "time": "3:35 pm → 25 min",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "Introduction to Accessibility",
+              "time": "4:00 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Erissa Duvall"
+              ]
+            },
+            {
+              "title": "Agentic DevOps - Incorporating Agents in SDLC",
+              "time": "4:00 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Rich Ross"
+              ]
+            },
+            {
+              "title": "Unlock the power of your browser's development tools",
+              "time": "4:00 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            },
+            {
+              "title": "How I Sidestepped 'Being Glue'",
+              "time": "4:00 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Fatima Taj"
+              ]
+            },
+            {
+              "title": "Everything New In C# 14",
+              "time": "4:00 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "TechBash Game Night",
+              "time": "7:00 pm - 10:55 pm",
+              "room": "River Rooms",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Friday, November 7, 2025",
+          "sessions": [
+            {
+              "title": "Breakfast Fri",
+              "time": "8:00 am → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "[FAMILY DAY] STEM Activity – Building Bridges",
+              "time": "9:00 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Andrew Potozniak"
+              ]
+            },
+            {
+              "title": "Things you can do if you bite off more than you can chew",
+              "time": "9:00 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Zac O'Donnell"
+              ]
+            },
+            {
+              "title": "Rediscovering Entity Framework Core: Speed, Flexibility, and Power for Modern Development",
+              "time": "9:00 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Barret Blake"
+              ]
+            },
+            {
+              "title": "AI Anywhere: Overcoming Challenges in Offline and Mobile Model Deployment",
+              "time": "9:00 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Samuel Gomez"
+              ]
+            },
+            {
+              "title": "Resilient .NET Services With Polly",
+              "time": "9:00 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "Family Day - Open Play",
+              "time": "9:00 am - 12:30 pm",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "[FAMILY DAY] Money Mastery for Kids: A Fun Game of Financial Choices",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Hannah Lorenzo",
+                "Chris Lorenzo"
+              ]
+            },
+            {
+              "title": "Reasonable Accommodations in the Workplace",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Erissa Duvall"
+              ]
+            },
+            {
+              "title": "30ms of Cloudflare Wizardry with Code and Coffee: TLDR;",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Bob Fornal"
+              ]
+            },
+            {
+              "title": "Verbs, Not Nouns: Writing Documentation Users Want to Read",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Brian MacDonald"
+              ]
+            },
+            {
+              "title": "Notebooks in VS Code",
+              "time": "10:20 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "[FAMILY DAY] Creating our young roboticist's!",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Mandy Meindersma"
+              ]
+            },
+            {
+              "title": "Real-World Coding With AI: Effective Tools & Workflows",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "John Riviello"
+              ]
+            },
+            {
+              "title": "Case of the 'Mondays'... Where's the Motivation?",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Aubrey Wade"
+              ]
+            },
+            {
+              "title": "Networking for Introverts: Build, Maintain, and Use Networks Without Being Creepy",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Brian MacDonald"
+              ]
+            },
+            {
+              "title": "Building Distributed Apps in Minutes with .NET Aspire: Simplifying Complexity",
+              "time": "11:30 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Barret Blake"
+              ]
+            },
+            {
+              "title": "Lunch Fri",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "[FAMILY DAY] Fighting Robots: Hands-on STEM principles",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Zac O'Donnell"
+              ]
+            },
+            {
+              "title": "Beyond Prompts: Unlocking the Transformational Side of AI",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Andrew Potozniak"
+              ]
+            },
+            {
+              "title": "Get Promoted",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Mike Rapa"
+              ]
+            },
+            {
+              "title": "Model Context Protocol: The Agent's Utility Belt",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Rich Ross"
+              ]
+            },
+            {
+              "title": "Developing New W3C Web Platform Features",
+              "time": "2:40 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "John Riviello"
+              ]
+            },
+            {
+              "title": "Azure Without the Portal",
+              "time": "2:40 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "Can I get that for you? Using AI Agents",
+              "time": "2:40 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Jason Farrell"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2026",
+      "source": "https://sessionize.com/api/v2/4aqd7qgh/view/GridSmart?under=True",
+      "wayback": "https://web.archive.org/web/20260910081851/https://techbash.com/schedule",
+      "days": [
+        {
+          "date": "Tuesday, October 13, 2026",
+          "sessions": [
+            {
+              "title": "Breakfast Tue",
+              "time": "8:00 am → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": ".NET Workshop with Hands-On API Building",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Sagewood",
+              "speakers": [
+                "Joseph Guadagno"
+              ]
+            },
+            {
+              "title": "My First Kubernetes Cluster",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Rosewood",
+              "speakers": [
+                "Gene Gotimer"
+              ]
+            },
+            {
+              "title": "Practical Jumpstart: Building Enterprise Apps with .NET MAUI Blazor",
+              "time": "9:00 am - 5:00 pm",
+              "room": "Ironwood",
+              "speakers": [
+                "Mitchel Sellers"
+              ]
+            },
+            {
+              "title": "Speak Geek: Unlocking Communication Superpowers",
+              "time": "9:00 am - 12:30 pm",
+              "room": "Aloeswood",
+              "speakers": [
+                "Emily Harden",
+                "Amy Norris"
+              ]
+            },
+            {
+              "title": "Threat Modeling with AI – Half-day Workshop",
+              "time": "9:00 am - 12:30 pm",
+              "room": "Salons E/F",
+              "speakers": [
+                "Robert Hurlbut"
+              ]
+            },
+            {
+              "title": "Lunch Tue",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "A Developer's Guide to Open Source Web Mapping Libraries",
+              "time": "1:30 pm - 5:00 pm",
+              "room": "Aloeswood",
+              "speakers": [
+                "Courtney Yatteau"
+              ]
+            },
+            {
+              "title": "AI Open Discussion",
+              "time": "1:30 pm - 5:00 pm",
+              "room": "Salons E/F",
+              "speakers": []
+            },
+            {
+              "title": "Tuesday PM Break",
+              "time": "3:35 pm → 25 min",
+              "room": "Salons C/D",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Wednesday, October 14, 2026",
+          "sessions": [
+            {
+              "title": "Breakfast Wed",
+              "time": "7:30 am → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "Competence is Overrated",
+              "time": "8:30 am → 90 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Amy Norris"
+              ]
+            },
+            {
+              "title": "Visit the TechBash sponsors",
+              "time": "10:00 am - 5:00 pm",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "Stop Scraping, Start Generating: Why Synthetic Data is the Startup Superpower",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Varun Joshi"
+              ]
+            },
+            {
+              "title": "Beyond Code: The Leadership Shift Senior Engineers Avoid",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Sophia Mikelionis"
+              ]
+            },
+            {
+              "title": "The Accidental Leader: How to Succeed When You Weren’t Planning to Lead",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Emily Harden"
+              ]
+            },
+            {
+              "title": "“But It Was Logged!” Modern Logging and Observability for .NET & Blazor",
+              "time": "10:20 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Mitchel Sellers"
+              ]
+            },
+            {
+              "title": "Is This Test Worth It? Evaluating the Real Value of Testing",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Tim Lytle"
+              ]
+            },
+            {
+              "title": "Find Bugs Faster through ViewModel and API Library Testing",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Andy Lech"
+              ]
+            },
+            {
+              "title": "Skills to Bills: A Users Guide to Demonstrated Competency",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Nerando Johnson"
+              ]
+            },
+            {
+              "title": "From Idea to Design for Non-Designers",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Abbey Perini"
+              ]
+            },
+            {
+              "title": "Aspire 13: One AppHost, Many Languages",
+              "time": "11:30 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "Wed Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "Spatial Data in .NET: From Database to Dashboard",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Tim Purdum"
+              ]
+            },
+            {
+              "title": "Designing APIs for Smart Data Consumption",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Andy Lech"
+              ]
+            },
+            {
+              "title": "Beyond Procedural Logic: Solving Problems Outside the Query",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Barry Stahl"
+              ]
+            },
+            {
+              "title": "I Accidentally Built a Live Tile Platform",
+              "time": "1:30 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Jeffrey T. Fritz"
+              ]
+            },
+            {
+              "title": "The How and Why of DevOps",
+              "time": "2:35 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jason Farrell"
+              ]
+            },
+            {
+              "title": "Less JavaScript, More Platform: Modern Browser APIs Front-End Developers Should Actually Use",
+              "time": "2:35 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Courtney Yatteau"
+              ]
+            },
+            {
+              "title": "Assume Nothing (Or At Least, Assume Less)",
+              "time": "2:35 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Amy Norris"
+              ]
+            },
+            {
+              "title": "Architecting Agentic Apps",
+              "time": "2:35 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Ankita Sood"
+              ]
+            },
+            {
+              "title": "Packing Light with VS Code 🧳",
+              "time": "2:35 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Sam Basu"
+              ]
+            },
+            {
+              "title": "Wed Snack Break",
+              "time": "3:35 pm → 25 min",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "Back to the Roots: Testing in the Age of AI",
+              "time": "4:00 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jakub Janczyk"
+              ]
+            },
+            {
+              "title": "Personalizing Your Random Numbers",
+              "time": "4:00 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Scott Sosna"
+              ]
+            },
+            {
+              "title": "Real-World .NET in the Enterprise: What Changes When Your Codebase Has 10 Years of History",
+              "time": "4:00 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Ben Hooper"
+              ]
+            },
+            {
+              "title": "Decision Driven Architecture",
+              "time": "4:00 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Marcin Samsonowski"
+              ]
+            },
+            {
+              "title": "Not Your Mother's or Father's C#",
+              "time": "4:00 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Brendan Enrick"
+              ]
+            },
+            {
+              "title": "Party with Palermo (Welcome Reception)",
+              "time": "7:00 pm → 120 min",
+              "room": "River Rooms",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Thursday, October 15, 2026",
+          "sessions": [
+            {
+              "title": "Thu Breakfast",
+              "time": "7:30 am → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "AI Software Factory: How to deliver features during lunch",
+              "time": "8:30 am → 90 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Jeffrey Palermo"
+              ]
+            },
+            {
+              "title": "Visit the TechBash sponsors",
+              "time": "10:00 am - 5:00 pm",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "I tested different prompt injection mitigations, here is what actually works",
+              "time": "10:20 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Mohamed AboElKheir"
+              ]
+            },
+            {
+              "title": "GitOps in Practice: What Nobody Tells You About Multi-Environment Deployments",
+              "time": "10:20 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Ben Hooper"
+              ]
+            },
+            {
+              "title": "AI Image Generation",
+              "time": "10:20 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "Building AI Features That Feel Fun Without Feeling Broken",
+              "time": "10:20 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Courtney Yatteau"
+              ]
+            },
+            {
+              "title": "Building MCP Servers in .NET",
+              "time": "10:20 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": "Real-Time Data Visualization in Blazor",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Tim Purdum"
+              ]
+            },
+            {
+              "title": ".NET Aspire & Existing Projects: Elevate Developer Experiences",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Mitchel Sellers"
+              ]
+            },
+            {
+              "title": "Modern Angular 🤝 Modern CSS",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Ankita Sood"
+              ]
+            },
+            {
+              "title": "Data Modeling for Software Engineers",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Scott Sosna"
+              ]
+            },
+            {
+              "title": "No Leaks Detected!! Building Secure Azure Apps",
+              "time": "11:30 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Jason Farrell"
+              ]
+            },
+            {
+              "title": "Thursday Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": []
+            },
+            {
+              "title": "MITRE ATT&CK for Developers",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Chris Ayers"
+              ]
+            },
+            {
+              "title": "Unit Testing Your Transactional Database",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Dan Mallott"
+              ]
+            },
+            {
+              "title": "The Anatomy of DuckDB: How an In-Process OLAP Engine Works in Pure Python",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Varun Joshi",
+                "Abhinav Bohra"
+              ]
+            },
+            {
+              "title": "Command Your Droids: Creating your own AI software factory",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Jonathan Markman"
+              ]
+            },
+            {
+              "title": "Back to Basics: Essential JavaScript Foundations for Modern Framework Development",
+              "time": "1:30 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Nerando Johnson"
+              ]
+            },
+            {
+              "title": "Scaling Your .NET Application Using Azure",
+              "time": "2:35 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Joseph Guadagno"
+              ]
+            },
+            {
+              "title": "Git Configuration secrets THEY don't want you to know about",
+              "time": "2:35 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Ken Versaw"
+              ]
+            },
+            {
+              "title": "Eliminating Hidden Dangers to Your Applications: Patterns for Reliable Systems",
+              "time": "2:35 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Barry Stahl"
+              ]
+            },
+            {
+              "title": "Are AI Agents the Ultimate Confused Deputy? How AI Agents' Capabilities Are Being Abused",
+              "time": "2:35 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Mohamed AboElKheir"
+              ]
+            },
+            {
+              "title": "Build Hybrid Apps with .NET",
+              "time": "2:35 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Sam Basu"
+              ]
+            },
+            {
+              "title": "Thu Snack Break",
+              "time": "3:35 pm → 25 min",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "Restoring Lost Work in Git: A Forbidden Love Story",
+              "time": "4:00 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Abbey Perini"
+              ]
+            },
+            {
+              "title": "Modern .NET Configuration",
+              "time": "4:00 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Kevin Griffin"
+              ]
+            },
+            {
+              "title": "Leveraging Azure's Free Tier for Home Automation",
+              "time": "4:00 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Dan Mallott"
+              ]
+            },
+            {
+              "title": "Influence is a technical skill",
+              "time": "4:00 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            },
+            {
+              "title": "The Engineers AI Can’t Replace",
+              "time": "4:00 pm → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Eric Adamski"
+              ]
+            },
+            {
+              "title": "TechBash Game Night",
+              "time": "7:00 pm - 11:00 pm",
+              "room": "River Rooms",
+              "speakers": []
+            }
+          ]
+        },
+        {
+          "date": "Friday, October 16, 2026",
+          "sessions": [
+            {
+              "title": "Fri Breakfast",
+              "time": "8:00 am → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "[FAMILY DAY] Mad Science Lab",
+              "time": "9:00 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jim Vomero"
+              ]
+            },
+            {
+              "title": "The Great Broadening: How AI Is Reshaping Roles, Not Replacing Them",
+              "time": "9:00 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Eric Adamski"
+              ]
+            },
+            {
+              "title": "From Idea to Working Application in 50 minutes!",
+              "time": "9:00 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Andrew Potozniak"
+              ]
+            },
+            {
+              "title": "1,001 Ways to Go Async: From go func() to Graceful Concurrency",
+              "time": "9:00 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Cleyrol Santana Cristopher"
+              ]
+            },
+            {
+              "title": "Dev Containers. What are they and why do you need them?",
+              "time": "9:00 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Joseph Guadagno"
+              ]
+            },
+            {
+              "title": "Family Day - Open Play",
+              "time": "9:00 am - 2:30 pm",
+              "room": "River Rooms",
+              "speakers": []
+            },
+            {
+              "title": "[FAMILY DAY] Money Mastery for Kids: A Fun Game of Financial Choices",
+              "time": "10:15 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Hannah Lorenzo"
+              ]
+            },
+            {
+              "title": "Keeping Secrets Out of Your Pipeline",
+              "time": "10:15 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Gene Gotimer"
+              ]
+            },
+            {
+              "title": "The S in MCP is for Security",
+              "time": "10:15 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Jonathan \"J.\" Tower"
+              ]
+            },
+            {
+              "title": "Influencing workflows in an AI-driven world",
+              "time": "10:15 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Nicole Tibaldi"
+              ]
+            },
+            {
+              "title": "[FAMILY DAY] Launching Rockets",
+              "time": "11:30 am → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Andrew Potozniak"
+              ]
+            },
+            {
+              "title": "Red, Green, Refactor… What TDD Taught Me About Managing People",
+              "time": "11:30 am → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Jim Vomero"
+              ]
+            },
+            {
+              "title": "Castle Defense 101 (aka Threat Modeling)",
+              "time": "11:30 am → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Gene Gotimer"
+              ]
+            },
+            {
+              "title": "Develop Your Personal Note Taking Practice",
+              "time": "11:30 am → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "New shapes of software teams with Agentic AI",
+              "time": "11:30 am → 60 min",
+              "room": "Salons E/F",
+              "speakers": [
+                "Richard Goforth"
+              ]
+            },
+            {
+              "title": "Friday Lunch",
+              "time": "12:30 pm → 60 min",
+              "room": "Salons C/D",
+              "speakers": []
+            },
+            {
+              "title": "BattleSnake in 50 Minutes: Building a Snake from Scratch",
+              "time": "1:30 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Tim Lytle"
+              ]
+            },
+            {
+              "title": "Laid Off and Leveled Up: My Journey to Challenge the Team I Once Called Mine!",
+              "time": "1:30 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Chris Lorenzo"
+              ]
+            },
+            {
+              "title": "Coming Soon To C# 15",
+              "time": "1:30 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Scott Kay"
+              ]
+            },
+            {
+              "title": "Pragmatic AI in .NET: 10 AI Features Users Want in Your .NET Apps",
+              "time": "1:30 pm → 60 min",
+              "room": "Aloeswood",
+              "speakers": [
+                "Jonathan \"J.\" Tower"
+              ]
+            },
+            {
+              "title": "Claude Herder: Adding determinism to your coding agents",
+              "time": "2:40 pm → 60 min",
+              "room": "Sagewood",
+              "speakers": [
+                "Jonathan Markman"
+              ]
+            },
+            {
+              "title": "Azure Without the Portal",
+              "time": "2:40 pm → 60 min",
+              "room": "Rosewood",
+              "speakers": [
+                "Matthew Burleigh"
+              ]
+            },
+            {
+              "title": "Building Better Teams: The Power of Communication, Conflict Resolution, and Emotional Health",
+              "time": "2:40 pm → 60 min",
+              "room": "Ironwood",
+              "speakers": [
+                "Hannah Lorenzo"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

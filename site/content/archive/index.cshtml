@@ -1,0 +1,30 @@
+---
+template: archive.cshtml
+title: TechBash Event Archive (2016-2026)
+metaDescription: Browse past TechBash developer conferences from 2016 through 2026, including archived schedules, speakers, sponsors, and session materials.
+---
+@model TechBash.StaticGen.RazorPageModel
+@{
+    var events = Model.Data.GetData("archive-events.json").GetProperty("events");
+}
+<p class="eyebrow">Conference History</p>
+<h1>TechBash Event Archive</h1>
+<p>Explore past TechBash developer conferences at Kalahari Resorts from our inaugural 2016 event through 2026. (TechBash paused in-person events during 2020 and 2021 due to COVID-19.)</p>
+
+<div class="archive-year-grid">
+@foreach (var ev in events.EnumerateArray())
+{
+    var year = ev.GetProperty("year").GetString() ?? "";
+    var title = ev.GetProperty("title").GetString() ?? "";
+    var dates = ev.GetProperty("dates").GetString() ?? "";
+    var summary = ev.GetProperty("summary").GetString() ?? "";
+    <a class="archive-year-card" href="/@year/">
+        <div>
+            <h2>@title</h2>
+            <p class="blog-meta">@dates</p>
+            <p>@summary</p>
+        </div>
+        <strong>View @year Archive &rarr;</strong>
+    </a>
+}
+</div>

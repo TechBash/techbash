@@ -29,8 +29,8 @@
 
 ## 5. Blog Archive & Historical Event Archive
 
-- [ ] 5.1 Migrate all 2019–2026 blog posts from `_archive/TechBash.Static` into `site/content/blog/YYYY/MM/DD/*.md`, normalizing front matter (`title`, `date`, `summary`) and auditing any non-ASCII slugs; verify `site/content/blog/index.cshtml` auto-generates `/blog/index.html` sorted newest first and `dist/feed.xml` includes the migrated posts.
-- [ ] 5.2 Migrate historical archive data (`archive-materials.json`, `archive-schedules.json`) and historical event assets (speaker/sponsor images) into `site/data/` and `site/static/`, and create `site/content/archive/index.cshtml` plus per-year archive pages (`site/content/2016/` through `site/content/2026/`); verify `/archive/` and every `/<year>/` route render cleanly on mobile and desktop and appear in `dist/sitemap.xml`.
+- [x] 5.1 Migrate all 2019–2026 blog posts from `_archive/TechBash.Static` into `site/content/blog/YYYY/MM/DD/*.md`, normalizing front matter (`title`, `date`, `summary`) and auditing any non-ASCII slugs; verify `site/content/blog/index.cshtml` auto-generates `/blog/index.html` sorted newest first and `dist/feed.xml` includes the migrated posts.
+- [x] 5.2 Migrate historical archive data (`archive-materials.json`, `archive-schedules.json`) and historical event assets (speaker/sponsor images) into `site/data/` and `site/static/`, and create `site/content/archive/index.cshtml` plus per-year archive pages (`site/content/2016/` through `site/content/2026/`); verify `/archive/` and every `/<year>/` route render cleanly on mobile and desktop and appear in `dist/sitemap.xml`.
 
 ## 6. Hosting, Redirects & End-to-End Verification
 
