@@ -2,12 +2,12 @@
   "siteName": "TechBash",
   "companyName": "TechBash Foundation",
   "baseUrl": "https://techbash.com",
-  "defaultTitle": "TechBash 2026 - Build. Learn. Connect.",
+  "defaultTitle": "TechBash 2027 - Build. Learn. Connect.",
   "defaultDescription": "Join TechBash, a community-run developer conference at Kalahari Resorts in Pocono Manor, Pennsylvania, for practical learning, modern software topics, and connection.",
-  "currentEventYear": 2026,
-  "nextEventYear": 2027,
-  "eventDates": "October 13-16, 2026",
-  "eventCountdownIso": "2026-10-13T08:00:00-04:00",
+  "currentEventYear": 2027,
+  "nextEventYear": 2028,
+  "eventDates": "October 11-13, 2027",
+  "eventCountdownIso": "2027-10-11T08:00:00-04:00",
   "venue": {
     "name": "Kalahari Resorts & Conventions",
     "location": "Pocono Manor, Pennsylvania",
@@ -27,7 +27,7 @@
     "eventId": "h5eiwhmk",
     "speakerWallScript": "https://sessionize.com/api/v2/h5eiwhmk/view/SpeakerWall",
     "scheduleScript": "https://sessionize.com/api/v2/h5eiwhmk/view/GridSmart",
-    "sessionsUrl": "https://sessionize.com/techbash-2026/"
+    "sessionsUrl": "https://sessionize.com/techbash-2027/"
   },
   "zohoCampaigns": {
     "actionUrl": "https://vlqh-zgph.maillist-manage.net/weboptin.zc",

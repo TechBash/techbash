@@ -22,7 +22,7 @@ Explore the [keynotes](/#keynotes), [workshops](/#workshops), [schedule](/schedu
 
 ## Venue
 
-TechBash 2026 takes place **October 13–16, 2026** at **Kalahari Resorts & Conventions** in Pocono Manor, Pennsylvania.
+TechBash 2027 takes place **Monday, October 11 – Wednesday, October 13, 2027** at **Kalahari Resorts & Conventions** in Pocono Manor, Pennsylvania.
 
 **Address:** 250 Kalahari Blvd, Pocono Manor, PA 18349
 
